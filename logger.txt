@@ -1,0 +1,1268 @@
+2025-05-01T08:26:33.764614400 : Stratégie de log changée : Fichier
+2025-05-01T08:32:38.288817600 : Stratégie de log changée : Fichier
+2025-05-01T08:32:39.286232200 : Nœud ajouté
+2025-05-01T08:32:40.221597700 : Arc ajouté
+2025-05-01T08:43:09.176341400 : Action : Ajouter un nœud
+2025-05-01T08:43:09.179866600 : Observer déclenché : addNode
+2025-05-01T08:43:09.187017100 : Nœud dessiné (1)
+2025-05-01T08:43:13.979590300 : Action : Ajouter un arc
+2025-05-01T08:43:13.980591500 : Observer déclenché : addEdge
+2025-05-01T08:43:14.971500300 : Action : Ajouter un arc
+2025-05-01T08:43:14.972500300 : Observer déclenché : addEdge
+2025-05-01T08:43:15.150793 : Action : Ajouter un arc
+2025-05-01T08:43:15.152072400 : Observer déclenché : addEdge
+2025-05-01T08:43:18.123703700 : Action : Ajouter un arc
+2025-05-01T08:43:18.124755300 : Observer déclenché : addEdge
+2025-05-01T08:43:24.997868900 : Action : Ajouter un nœud
+2025-05-01T08:43:24.998890 : Observer déclenché : addNode
+2025-05-01T08:43:24.999883600 : Nœud dessiné (2)
+2025-05-01T08:43:26.413198100 : Action : Ajouter un nœud
+2025-05-01T08:43:26.414197500 : Observer déclenché : addNode
+2025-05-01T08:43:26.415200 : Nœud dessiné (3)
+2025-05-01T08:43:28.133471800 : Action : Ajouter un nœud
+2025-05-01T08:43:28.133471800 : Observer déclenché : addNode
+2025-05-01T08:43:28.135971500 : Nœud dessiné (4)
+2025-05-01T08:43:29.287398700 : Action : Ajouter un nœud
+2025-05-01T08:43:29.287398700 : Observer déclenché : addNode
+2025-05-01T08:43:29.289902700 : Nœud dessiné (5)
+2025-05-01T08:43:33.823529 : Action : Ajouter un nœud
+2025-05-01T08:43:33.824532500 : Observer déclenché : addNode
+2025-05-01T08:43:33.825530300 : Nœud dessiné (6)
+2025-05-01T08:43:35.823388700 : Action : Ajouter un nœud
+2025-05-01T08:43:35.824407500 : Observer déclenché : addNode
+2025-05-01T08:43:35.825409700 : Nœud dessiné (7)
+2025-05-01T08:43:36.945735700 : Action : Ajouter un arc
+2025-05-01T08:43:36.946748200 : Observer déclenché : addEdge
+2025-05-01T08:43:36.956379300 : Arc dessiné entre deux nœuds
+2025-05-01T08:43:38.430763700 : Action : Ajouter un arc
+2025-05-01T08:43:38.431828 : Observer déclenché : addEdge
+2025-05-01T08:43:40.910980200 : Action : Ajouter un nœud
+2025-05-01T08:43:40.911965600 : Observer déclenché : addNode
+2025-05-01T08:43:40.912961500 : Nœud dessiné (8)
+2025-05-01T08:43:42.416840200 : Action : Ajouter un arc
+2025-05-01T08:43:42.417852200 : Observer déclenché : addEdge
+2025-05-01T08:57:51.393934400 : Action : Ajouter un nœud
+2025-05-01T08:57:51.395025700 : Mode sélectionné : addNode
+2025-05-01T08:57:51.888018100 : Nœud placé à : (169.60000000000002, 68.0)
+2025-05-01T08:57:53.338973800 : Action : Ajouter un nœud
+2025-05-01T08:57:53.338973800 : Mode sélectionné : addNode
+2025-05-01T08:57:53.995004600 : Nœud placé à : (538.4, 100.0)
+2025-05-01T08:57:55.220628700 : Action : Ajouter un arc
+2025-05-01T08:57:55.221624300 : Mode sélectionné : addEdge
+2025-05-01T08:57:56.817699500 : Arc créé entre deux nœuds.
+2025-05-01T08:57:58.402790600 : Action : Ajouter un nœud
+2025-05-01T08:57:58.402790600 : Mode sélectionné : addNode
+2025-05-01T08:57:59.108939700 : Nœud placé à : (90.4, 189.6)
+2025-05-01T08:58:01.275265300 : Action : Ajouter un nœud
+2025-05-01T08:58:01.276263300 : Mode sélectionné : addNode
+2025-05-01T08:58:01.869369800 : Nœud placé à : (469.6, 267.2)
+2025-05-01T08:58:02.765135800 : Action : Ajouter un arc
+2025-05-01T08:58:02.765135800 : Mode sélectionné : addEdge
+2025-05-01T08:58:04.364141700 : Arc créé entre deux nœuds.
+2025-05-01T09:07:44.218772300 : Fichier ouvert
+2025-05-01T09:40:02.398479500 : Action : Ajouter un nœud
+2025-05-01T09:40:02.400479700 : Mode sélectionné : addNode
+2025-05-01T09:40:03.321398 : Nœud décoré placé à : (127.19999999999999, 30.4)
+2025-05-01T09:40:07.579196800 : Action : Ajouter un nœud
+2025-05-01T09:40:07.580200600 : Mode sélectionné : addNode
+2025-05-01T09:40:08.301172500 : Nœud décoré placé à : (446.40000000000003, 140.0)
+2025-05-01T09:40:16.004636 : Action : Ajouter un nœud
+2025-05-01T09:40:16.005650500 : Mode sélectionné : addNode
+2025-05-01T09:40:16.373389 : Nœud décoré placé à : (112.80000000000001, 193.6)
+2025-05-01T09:40:50.526239 : Action : Ajouter un nœud
+2025-05-01T09:40:50.527230900 : Mode sélectionné : addNode
+2025-05-01T09:40:51.358821900 : Nœud décoré placé à : (174.40000000000003, 100.79999999999998)
+2025-05-01T09:41:02.606210400 : Action : Ajouter un nœud
+2025-05-01T09:41:02.607202800 : Mode sélectionné : addNode
+2025-05-01T09:41:02.999316500 : Nœud décoré placé à : (340.00000000000006, 259.20000000000005)
+2025-05-01T09:41:27.814892300 : Action : Ajouter un nœud
+2025-05-01T09:41:27.815896700 : Mode sélectionné : addNode
+2025-05-01T09:41:29.137202700 : Nœud décoré placé à : (29.600000000000023, 96.79999999999998)
+2025-05-01T09:41:33.135230 : Action : Ajouter un arc
+2025-05-01T09:41:33.136251 : Mode sélectionné : addEdge
+2025-05-01T09:41:35.280012700 : Arc décoré créé entre deux nœuds.
+2025-05-01T09:41:49.088257500 : Action : Ajouter un nœud
+2025-05-01T09:41:49.089269900 : Mode sélectionné : addNode
+2025-05-01T09:41:56.577189600 : Action : Ajouter un nœud
+2025-05-01T09:41:56.577189600 : Mode sélectionné : addNode
+2025-05-01T09:41:57.176755100 : Nœud décoré placé à : (360.00000000000006, 72.0)
+2025-05-01T09:42:08.905194400 : Action : Ajouter un nœud
+2025-05-01T09:42:08.905194400 : Mode sélectionné : addNode
+2025-05-01T09:42:10.480429400 : Action : Ajouter un nœud
+2025-05-01T09:42:10.481456100 : Mode sélectionné : addNode
+2025-05-01T09:42:10.977652900 : Nœud décoré placé à : (589.5999999999999, 5.600000000000001)
+2025-05-01T09:42:12.712877500 : Action : Ajouter un nœud
+2025-05-01T09:42:12.712877500 : Mode sélectionné : addNode
+2025-05-01T09:42:13.426395800 : Nœud décoré placé à : (462.40000000000003, 212.79999999999998)
+2025-05-01T09:42:18.441159200 : Action : Ajouter un nœud
+2025-05-01T09:42:18.441159200 : Mode sélectionné : addNode
+2025-05-01T09:42:18.898829400 : Nœud décoré placé à : (109.60000000000002, 300.8)
+2025-05-01T09:43:30.773994400 : Action : Ajouter un nœud
+2025-05-01T09:43:30.777150700 : Mode sélectionné : addNode
+2025-05-01T09:43:31.162249800 : Nœud décoré placé à : (76.0, 39.199999999999996)
+2025-05-01T09:43:35.811986200 : Action : Ajouter un nœud
+2025-05-01T09:43:35.812996100 : Mode sélectionné : addNode
+2025-05-01T09:43:36.124652100 : Nœud décoré placé à : (178.40000000000003, 171.2)
+2025-05-01T09:54:39.180827100 : Action : Ajouter un nœud
+2025-05-01T09:54:39.181826500 : Mode sélectionné : addNode
+2025-05-01T09:54:39.649685100 : Nœud décoré placé à : (487.2, 136.79999999999998)
+2025-05-01T09:54:45.986612200 : Action : Ajouter un nœud
+2025-05-01T09:54:45.986612200 : Mode sélectionné : addNode
+2025-05-01T09:54:46.428050600 : Nœud décoré placé à : (154.40000000000003, 77.6)
+2025-05-01T09:54:49.651369200 : Action : Ajouter un nœud
+2025-05-01T09:54:49.651879900 : Mode sélectionné : addNode
+2025-05-01T09:54:50.028712900 : Nœud décoré placé à : (119.19999999999999, 173.6)
+2025-05-01T09:54:54.091132700 : Action : Ajouter un nœud
+2025-05-01T09:54:54.092130100 : Mode sélectionné : addNode
+2025-05-01T09:54:54.474973200 : Nœud décoré placé à : (335.2, 389.6)
+2025-05-01T09:54:59.396577900 : Action : Ajouter un nœud
+2025-05-01T09:54:59.397592600 : Mode sélectionné : addNode
+2025-05-01T09:54:59.763957400 : Nœud décoré placé à : (240.8, 186.4)
+2025-05-01T09:56:33.142241500 : Action : Ajouter un nœud
+2025-05-01T09:56:33.143288400 : Mode sélectionné : addNode
+2025-05-01T09:56:33.452753500 : Nœud décoré placé à : (76.0, 40.800000000000004)
+2025-05-01T09:56:36.510854 : Action : Ajouter un nœud
+2025-05-01T09:56:36.511876700 : Mode sélectionné : addNode
+2025-05-01T09:56:36.967836900 : Nœud décoré placé à : (355.2, 64.80000000000001)
+2025-05-01T09:58:07.073402300 : Action : Ajouter un nœud
+2025-05-01T09:58:07.076651500 : Mode sélectionné : addNode
+2025-05-01T09:58:07.422036300 : Nœud décoré placé à : (31.19999999999999, 76.0)
+2025-05-01T09:58:09.857323400 : Action : Ajouter un nœud
+2025-05-01T09:58:09.858337700 : Mode sélectionné : addNode
+2025-05-01T09:58:11.465277800 : Nœud décoré placé à : (202.40000000000003, 144.0)
+2025-05-01T09:58:15.120421700 : Action : Ajouter un nœud
+2025-05-01T09:58:15.120421700 : Mode sélectionné : addNode
+2025-05-01T09:58:15.471768 : Nœud décoré placé à : (364.00000000000006, 84.79999999999998)
+2025-05-01T10:00:13.360207900 : Action : Ajouter un nœud
+2025-05-01T10:00:13.362226900 : Mode sélectionné : addNode
+2025-05-01T10:00:21.979483400 : Action : Ajouter un nœud
+2025-05-01T10:00:21.980486700 : Mode sélectionné : addNode
+2025-05-01T10:01:31.859120700 : Action : Ajouter un nœud
+2025-05-01T10:01:31.860122600 : Mode sélectionné : addNode
+2025-05-01T10:01:32.235987300 : Nœud décoré placé à : (21.600000000000023, 38.4)
+2025-05-01T10:01:39.917169300 : Action : Ajouter un nœud
+2025-05-01T10:01:39.918310800 : Mode sélectionné : addNode
+2025-05-01T10:01:40.429837700 : Nœud décoré placé à : (181.60000000000002, 172.0)
+2025-05-01T10:01:44.189322 : Action : Ajouter un nœud
+2025-05-01T10:01:44.190184800 : Mode sélectionné : addNode
+2025-05-01T10:01:45.550597100 : Nœud décoré placé à : (27.19999999999999, 89.6)
+2025-05-01T10:01:55.373308100 : Action : Ajouter un nœud
+2025-05-01T10:01:55.374302100 : Mode sélectionné : addNode
+2025-05-01T10:01:59.101408400 : Action : Ajouter un nœud
+2025-05-01T10:01:59.102522600 : Mode sélectionné : addNode
+2025-05-01T10:01:59.551006300 : Nœud décoré placé à : (83.19999999999999, 63.199999999999996)
+2025-05-01T10:02:22.413791700 : Action : Ajouter un nœud
+2025-05-01T10:02:22.414792700 : Mode sélectionné : addNode
+2025-05-01T10:02:22.876695900 : Nœud décoré placé à : (104.80000000000001, 73.6)
+2025-05-01T10:02:28.309509400 : Action : Ajouter un nœud
+2025-05-01T10:02:28.310547900 : Mode sélectionné : addNode
+2025-05-01T10:02:29.191805500 : Nœud décoré placé à : (316.00000000000006, 227.20000000000002)
+2025-05-01T10:12:23.244535100 : Action : Ajouter un nœud
+2025-05-01T10:12:23.246342600 : Mode sélectionné : addNode
+2025-05-01T10:12:23.769092500 : Nœud décoré placé à : (138,4, 60,8) - Remplissage : LightBlue, Bordure : Black
+2025-05-01T10:18:24.374106700 : Action : Ajouter un nœud
+2025-05-01T10:18:24.375112 : Mode sélectionné : addNode
+2025-05-01T10:18:25.272904800 : Nœud décoré placé à : (114,4, 34,4) - Remplissage : LightBlue, Bordure : Black
+2025-05-01T10:18:27.203267300 : Action : Ajouter un nœud
+2025-05-01T10:18:27.204260500 : Mode sélectionné : addNode
+2025-05-01T10:18:27.530861800 : Nœud décoré placé à : (327,2, 139,2) - Remplissage : LightBlue, Bordure : Black
+2025-05-01T10:18:29.314873700 : Action : Ajouter un arc
+2025-05-01T10:18:29.315862800 : Mode sélectionné : addEdge
+2025-05-01T10:18:34.044718700 : Arc décoré créé entre : (114,4, 34,4) → (327,2, 139,2) - Couleur : #808080
+2025-05-01T10:27:49.787942400 : Action : Ajouter un nœud
+2025-05-01T10:27:49.791286200 : Mode sélectionné : addNode
+2025-05-01T10:27:50.194868 : Nœud décoré placé à : (71,2, 41,6) - Remplissage : LightBlue, Bordure : Black
+2025-05-01T10:27:59.346958200 : Action : Ajouter un nœud
+2025-05-01T10:27:59.348235900 : Mode sélectionné : addNode
+2025-05-01T10:27:59.741007900 : Nœud décoré placé à : (369,6, 252,0) - Remplissage : #990000, Bordure : #003300
+2025-05-01T10:28:07.532692300 : Action : Ajouter un arc
+2025-05-01T10:28:07.532692300 : Mode sélectionné : addEdge
+2025-05-01T10:28:09.230720600 : Arc décoré entre : (71,2, 41,6) → (369,6, 252,0) - Couleur : #808080
+2025-05-01T10:28:18.052317100 : Action : Ajouter un nœud
+2025-05-01T10:28:18.053705200 : Mode sélectionné : addNode
+2025-05-01T10:28:22.084412500 : Action : Ajouter un nœud
+2025-05-01T10:28:22.085413500 : Mode sélectionné : addNode
+2025-05-01T10:28:22.485435300 : Nœud décoré placé à : (73,6, 120,0) - Remplissage : #661A33, Bordure : #003300
+2025-05-01T10:28:24.117122200 : Action : Ajouter un nœud
+2025-05-01T10:28:24.117122200 : Mode sélectionné : addNode
+2025-05-01T10:28:24.525789200 : Nœud décoré placé à : (420,8, 94,4) - Remplissage : #661A33, Bordure : #003300
+2025-05-01T10:28:26.957027100 : Action : Ajouter un arc
+2025-05-01T10:28:26.958041 : Mode sélectionné : addEdge
+2025-05-01T10:28:28.844850 : Arc décoré entre : (73,6, 120,0) → (420,8, 94,4) - Couleur : #808080
+2025-05-01T10:29:06.148435900 : Action : Ajouter un nœud
+2025-05-01T10:29:06.150446100 : Mode sélectionné : addNode
+2025-05-01T10:29:06.482667300 : Nœud décoré placé à : (46,4, 56,0) - Remplissage : LightBlue, Bordure : Black
+2025-05-01T10:29:07.894267500 : Action : Ajouter un nœud
+2025-05-01T10:29:07.895284700 : Mode sélectionné : addNode
+2025-05-01T10:29:08.327457500 : Nœud décoré placé à : (300,0, 86,4) - Remplissage : LightBlue, Bordure : Black
+2025-05-01T10:29:09.852393100 : Action : Ajouter un arc
+2025-05-01T10:29:09.853396 : Mode sélectionné : addEdge
+2025-05-01T10:29:15.886487200 : Arc décoré entre : (46,4, 56,0) → (300,0, 86,4) - Couleur : #808080
+2025-05-01T10:32:31.888468900 : Action : Ajouter un nœud
+2025-05-01T10:32:31.889991400 : Mode sélectionné : addNode
+2025-05-01T10:32:38.391727 : Action : Ajouter un nœud
+2025-05-01T10:32:38.392731200 : Mode sélectionné : addNode
+2025-05-01T10:32:42.462867900 : Action : Ajouter un nœud
+2025-05-01T10:32:42.462867900 : Mode sélectionné : addNode
+2025-05-01T10:32:42.787509200 : Nœud décoré placé à : (104,0, 42,4) - Remplissage : Red, Bordure : #800000
+2025-05-01T10:32:53.208676900 : Action : Ajouter un nœud
+2025-05-01T10:32:53.209679800 : Mode sélectionné : addNode
+2025-05-01T10:32:54.296179500 : Nœud décoré placé à : (135,2, 129,6) - Remplissage : #99B3FF, Bordure : #800000
+2025-05-01T10:32:56.535516300 : Action : Ajouter un nœud
+2025-05-01T10:32:56.536511200 : Mode sélectionné : addNode
+2025-05-01T10:32:57.001804600 : Nœud décoré placé à : (381,6, 171,2) - Remplissage : #99B3FF, Bordure : #800000
+2025-05-01T10:33:21.249074700 : Action : Ajouter un nœud
+2025-05-01T10:33:21.250074400 : Mode sélectionné : addNode
+2025-05-01T10:33:22.759456500 : Action : Ajouter un nœud
+2025-05-01T10:33:22.760744200 : Mode sélectionné : addNode
+2025-05-01T10:33:23.456401400 : Nœud décoré placé à : (105,6, 228,8) - Remplissage : #99B3FF, Bordure : #800000
+2025-05-01T10:33:24.759455900 : Action : Ajouter un nœud
+2025-05-01T10:33:24.760502600 : Mode sélectionné : addNode
+2025-05-01T10:33:25.312699300 : Nœud décoré placé à : (239,2, 264,0) - Remplissage : #99B3FF, Bordure : #800000
+2025-05-01T10:33:29.343639500 : Action : Ajouter un arc
+2025-05-01T10:33:29.344659 : Mode sélectionné : addEdge
+2025-05-01T10:33:31.104818500 : Arc décoré entre : (105,6, 228,8) → (239,2, 264,0) - Couleur : #001A80
+2025-05-01T10:33:36.576920600 : Action : Ajouter un arc
+2025-05-01T10:33:36.576920600 : Mode sélectionné : addEdge
+2025-05-01T10:33:38.560458700 : Arc décoré entre : (239,2, 264,0) → (381,6, 171,2) - Couleur : #001A80
+2025-05-01T10:33:41.511445500 : Action : Ajouter un arc
+2025-05-01T10:33:41.512444100 : Mode sélectionné : addEdge
+2025-05-01T10:33:47.281150 : Action : Ajouter un arc
+2025-05-01T10:33:47.282165300 : Mode sélectionné : addEdge
+2025-05-01T10:33:49.200963700 : Arc décoré entre : (381,6, 171,2) → (135,2, 129,6) - Couleur : #003300
+2025-05-01T10:52:26.533622600 : Action : Ajouter un nœud
+2025-05-01T10:52:26.536420500 : Mode sélectionné : addNode
+2025-05-01T10:52:26.888351100 : Nœud décoré placé à : (32,8, 68,8) - Remplissage : LightBlue, Bordure : Black
+2025-05-01T10:52:27.971805 : Action : Ajouter un nœud
+2025-05-01T10:52:27.971805 : Mode sélectionné : addNode
+2025-05-01T10:52:28.555956 : Nœud décoré placé à : (343,2, 148,0) - Remplissage : LightBlue, Bordure : Black
+2025-05-01T10:52:41.539797 : Action : Ajouter un arc
+2025-05-01T10:52:41.540813900 : Mode sélectionné : addEdge
+2025-05-01T10:52:43.076684300 : Arc décoré entre : (32,8, 68,8) → (343,2, 148,0) - Couleur : #808080
+2025-05-01T10:52:45.683992800 : Action : Ajouter un nœud
+2025-05-01T10:52:45.684996500 : Mode sélectionné : addNode
+2025-05-01T10:52:47.203673100 : Nœud décoré placé à : (229,6, 247,2) - Remplissage : LightBlue, Bordure : Black
+2025-05-01T10:52:49.587329800 : Action : Ajouter un arc
+2025-05-01T10:52:49.588330900 : Mode sélectionné : addEdge
+2025-05-01T10:52:50.917127500 : Arc décoré entre : (343,2, 148,0) → (229,6, 247,2) - Couleur : #808080
+2025-05-01T10:52:58.354856900 : Action : Ajouter un nœud
+2025-05-01T10:52:58.355876300 : Mode sélectionné : addNode
+2025-05-01T10:53:02.964465 : Nœud décoré placé à : (409,6, 248,0) - Remplissage : LightBlue, Bordure : Black
+2025-05-01T10:53:04.795277600 : Action : Ajouter un nœud
+2025-05-01T10:53:04.796279700 : Mode sélectionné : addNode
+2025-05-01T10:53:06.875950 : Nœud décoré placé à : (309,6, 20,0) - Remplissage : LightBlue, Bordure : Black
+2025-05-01T10:53:08.140015400 : Action : Ajouter un arc
+2025-05-01T10:53:08.141029400 : Mode sélectionné : addEdge
+2025-05-01T10:53:09.755758400 : Arc décoré entre : (309,6, 20,0) → (343,2, 148,0) - Couleur : #808080
+2025-05-01T10:53:10.962314200 : Action : Ajouter un arc
+2025-05-01T10:53:10.962314200 : Mode sélectionné : addEdge
+2025-05-01T10:53:12.683757300 : Arc décoré entre : (343,2, 148,0) → (409,6, 248,0) - Couleur : #808080
+2025-05-01T10:59:02.093799300 : Action : Ajouter un nœud
+2025-05-01T10:59:02.093799300 : Mode sélectionné : addNode
+2025-05-01T10:59:10.228217100 : Nœud décoré placé à : (76,0, 34,4) - Remplissage : LightBlue, Bordure : Black
+2025-05-01T10:59:11.175429400 : Action : Ajouter un nœud
+2025-05-01T10:59:11.176431 : Mode sélectionné : addNode
+2025-05-01T10:59:12.222706 : Nœud décoré placé à : (119,2, 132,8) - Remplissage : LightBlue, Bordure : Black
+2025-05-01T10:59:13.174072600 : Action : Ajouter un nœud
+2025-05-01T10:59:13.175158200 : Mode sélectionné : addNode
+2025-05-01T10:59:14.133169100 : Nœud décoré placé à : (240,0, 24,0) - Remplissage : LightBlue, Bordure : Black
+2025-05-01T10:59:17.031510100 : Action : Ajouter un arc
+2025-05-01T10:59:17.031510100 : Mode sélectionné : addEdge
+2025-05-01T10:59:18.128563400 : Arc décoré entre : (76,0, 34,4) → (119,2, 132,8) - Couleur : #808080
+2025-05-01T10:59:18.950738600 : Action : Ajouter un arc
+2025-05-01T10:59:18.951752100 : Mode sélectionné : addEdge
+2025-05-01T10:59:20.303009 : Arc décoré entre : (119,2, 132,8) → (240,0, 24,0) - Couleur : #808080
+2025-05-01T10:59:35.238160700 : Action : Ajouter un nœud
+2025-05-01T10:59:35.239467700 : Mode sélectionné : addNode
+2025-05-01T10:59:35.774949800 : Nœud décoré placé à : (227,2, 125,6) - Remplissage : LightBlue, Bordure : Black
+2025-05-01T10:59:36.870337100 : Action : Ajouter un arc
+2025-05-01T10:59:36.870337100 : Mode sélectionné : addEdge
+2025-05-01T10:59:39.926629500 : Arc décoré entre : (119,2, 132,8) → (227,2, 125,6) - Couleur : #808080
+2025-05-01T10:59:41.109589300 : Action : Ajouter un arc
+2025-05-01T10:59:41.110595900 : Mode sélectionné : addEdge
+2025-05-01T10:59:42.535228300 : Arc décoré entre : (240,0, 24,0) → (227,2, 125,6) - Couleur : #808080
+2025-05-01T10:59:56.590739600 : Aucune stratégie sélectionnée
+2025-05-01T10:59:58.686271900 : Aucune stratégie sélectionnée
+2025-05-01T11:09:29.120848700 : Action : Ajouter un nœud
+2025-05-01T11:09:29.122359300 : Mode sélectionné : addNode
+2025-05-01T11:09:29.566047700 : Nœud N0 décoré placé à : (121,6, 67,2) - Remplissage : LightBlue, Bordure : Black
+2025-05-01T11:09:30.415939700 : Action : Ajouter un nœud
+2025-05-01T11:09:30.416941100 : Mode sélectionné : addNode
+2025-05-01T11:09:30.777415100 : Nœud N1 décoré placé à : (407,2, 116,0) - Remplissage : LightBlue, Bordure : Black
+2025-05-01T11:09:31.554306 : Action : Ajouter un nœud
+2025-05-01T11:09:31.554306 : Mode sélectionné : addNode
+2025-05-01T11:09:32.066408 : Nœud N2 décoré placé à : (191,2, 182,4) - Remplissage : LightBlue, Bordure : Black
+2025-05-01T11:09:35.849889200 : Action : Ajouter un arc
+2025-05-01T11:09:35.850892600 : Mode sélectionné : addEdge
+2025-05-01T11:09:37.259620 : Arc décoré ajouté de N0 à N2 - Couleur : #808080
+2025-05-01T11:09:38.088566800 : Action : Ajouter un arc
+2025-05-01T11:09:38.088566800 : Mode sélectionné : addEdge
+2025-05-01T11:09:39.681698700 : Arc décoré ajouté de N2 à N1 - Couleur : #808080
+2025-05-01T11:11:41.535924500 : Action : Ajouter un nœud
+2025-05-01T11:11:41.539129400 : Mode sélectionné : addNode
+2025-05-01T11:12:23.643892300 : Action : Ajouter un nœud
+2025-05-01T11:12:23.645903700 : Mode sélectionné : addNode
+2025-05-01T11:12:23.943509400 : Nœud N0 décoré placé à : (100,0, 71,2) - Remplissage : LightBlue, Bordure : Black
+2025-05-01T11:12:28.761444 : Action : Ajouter un nœud
+2025-05-01T11:12:28.762652800 : Mode sélectionné : addNode
+2025-05-01T11:12:29.515748700 : Nœud N1 décoré placé à : (196,0, 152,0) - Remplissage : LightBlue, Bordure : Black
+2025-05-01T11:12:30.411045700 : Action : Ajouter un nœud
+2025-05-01T11:12:30.411045700 : Mode sélectionné : addNode
+2025-05-01T11:12:30.802859200 : Nœud N2 décoré placé à : (394,4, 44,0) - Remplissage : LightBlue, Bordure : Black
+2025-05-01T11:12:32.506058800 : Action : Ajouter un arc
+2025-05-01T11:12:32.507059900 : Mode sélectionné : addEdge
+2025-05-01T11:12:33.861105500 : Arc décoré ajouté de N0 à N1 - Couleur : #808080
+2025-05-01T11:12:37.289064700 : Action : Ajouter un arc
+2025-05-01T11:12:37.290069800 : Mode sélectionné : addEdge
+2025-05-01T11:12:39.082892600 : Arc décoré ajouté de N1 à N2 - Couleur : #808080
+2025-05-01T11:12:43.640543300 : Action : Ajouter un nœud
+2025-05-01T11:12:43.641601 : Mode sélectionné : addNode
+2025-05-01T11:12:44.962630300 : Nœud N3 décoré placé à : (93,6, 213,6) - Remplissage : LightBlue, Bordure : Black
+2025-05-01T11:12:47.674209900 : Action : Ajouter un nœud
+2025-05-01T11:12:47.675206100 : Mode sélectionné : addNode
+2025-05-01T11:12:49.233475100 : Nœud N4 décoré placé à : (240,8, 211,2) - Remplissage : LightBlue, Bordure : Black
+2025-05-01T11:12:50.554386300 : Action : Ajouter un arc
+2025-05-01T11:12:50.554386300 : Mode sélectionné : addEdge
+2025-05-01T11:12:52.530354700 : Arc décoré ajouté de N3 à N1 - Couleur : #808080
+2025-05-01T11:12:53.393504700 : Action : Ajouter un arc
+2025-05-01T11:12:53.393504700 : Mode sélectionné : addEdge
+2025-05-01T11:12:54.826305500 : Arc décoré ajouté de N1 à N4 - Couleur : #808080
+2025-05-01T11:13:29.338056200 : Aucune stratégie sélectionnée
+2025-05-01T11:13:47.017807800 : Aucune stratégie sélectionnée
+2025-05-01T11:15:07.311525500 : Action : Ajouter un nœud
+2025-05-01T11:15:07.312528800 : Mode sélectionné : addNode
+2025-05-01T11:15:07.663479700 : Nœud N0 décoré placé à : (16,8, 28,8) - Remplissage : LightBlue, Bordure : Black
+2025-05-01T11:15:08.385669100 : Action : Ajouter un nœud
+2025-05-01T11:15:08.386841800 : Mode sélectionné : addNode
+2025-05-01T11:15:08.761984500 : Nœud N1 décoré placé à : (352,0, 161,6) - Remplissage : LightBlue, Bordure : Black
+2025-05-01T11:15:09.506958100 : Action : Ajouter un nœud
+2025-05-01T11:15:09.507931800 : Mode sélectionné : addNode
+2025-05-01T11:15:09.875728400 : Nœud N2 décoré placé à : (395,2, 17,6) - Remplissage : LightBlue, Bordure : Black
+2025-05-01T11:15:10.731442400 : Action : Ajouter un arc
+2025-05-01T11:15:10.732464100 : Mode sélectionné : addEdge
+2025-05-01T11:15:12.069223 : Arc décoré ajouté de N0 à N1 - Couleur : #808080
+2025-05-01T11:15:12.938419300 : Action : Ajouter un arc
+2025-05-01T11:15:12.939417900 : Mode sélectionné : addEdge
+2025-05-01T11:15:14.723543400 : Arc décoré ajouté de N1 à N2 - Couleur : #808080
+2025-05-01T11:15:15.730173500 : Action : Ajouter un arc
+2025-05-01T11:15:15.731466400 : Mode sélectionné : addEdge
+2025-05-01T11:15:16.995612500 : Arc décoré ajouté de N0 à N2 - Couleur : #808080
+2025-05-01T11:20:34.804692 : Action : Ajouter un nœud
+2025-05-01T11:20:34.807285200 : Mode sélectionné : addNode
+2025-05-01T11:20:36.515973300 : Action : Ajouter un nœud
+2025-05-01T11:20:36.516986800 : Mode sélectionné : addNode
+2025-05-01T11:20:37.472905800 : Nœud N0 décoré placé à : (39,2, 136,8) - Remplissage : LightBlue, Bordure : Black
+2025-05-01T11:20:38.723187200 : Action : Ajouter un nœud
+2025-05-01T11:20:38.723187200 : Mode sélectionné : addNode
+2025-05-01T11:20:39.517509400 : Nœud N1 décoré placé à : (243,2, 113,6) - Remplissage : LightBlue, Bordure : Black
+2025-05-01T11:20:46.260255900 : Action : Ajouter un nœud
+2025-05-01T11:20:46.260255900 : Mode sélectionné : addNode
+2025-05-01T11:20:48.387710200 : Action : Ajouter un nœud
+2025-05-01T11:20:48.388704800 : Mode sélectionné : addNode
+2025-05-01T11:20:48.829318 : Nœud N2 décoré placé à : (14,4, 20,0) - Remplissage : LightBlue, Bordure : Black
+2025-05-01T11:20:52.836152 : Action : Ajouter un nœud
+2025-05-01T11:20:52.836152 : Mode sélectionné : addNode
+2025-05-01T11:20:54.883450800 : Action : Ajouter un nœud
+2025-05-01T11:20:54.884620900 : Mode sélectionné : addNode
+2025-05-01T11:20:55.373611300 : Nœud N3 décoré placé à : (300,0, 264,0) - Remplissage : LightBlue, Bordure : Black
+2025-05-01T11:20:58.036059900 : Action : Ajouter un arc
+2025-05-01T11:20:58.037093900 : Mode sélectionné : addEdge
+2025-05-01T11:20:59.242969800 : Arc décoré ajouté de N2 à N0 - Couleur : #808080
+2025-05-01T11:21:00.020787600 : Action : Ajouter un arc
+2025-05-01T11:21:00.021311600 : Mode sélectionné : addEdge
+2025-05-01T11:21:01.772709300 : Arc décoré ajouté de N0 à N3 - Couleur : #808080
+2025-05-01T11:21:02.611404200 : Action : Ajouter un arc
+2025-05-01T11:21:02.612430 : Mode sélectionné : addEdge
+2025-05-01T11:21:04.339829800 : Arc décoré ajouté de N0 à N1 - Couleur : #808080
+2025-05-01T11:21:06.451861500 : Action : Ajouter un arc
+2025-05-01T11:21:06.452852400 : Mode sélectionné : addEdge
+2025-05-01T11:21:07.829651 : Arc décoré ajouté de N2 à N1 - Couleur : #808080
+2025-05-01T11:21:52.027743200 : Action : Ajouter un nœud
+2025-05-01T11:21:52.028740100 : Mode sélectionné : addNode
+2025-05-01T11:21:53.084952800 : Nœud N4 décoré placé à : (300,8, 151,2) - Remplissage : LightBlue, Bordure : Black
+2025-05-01T11:21:55.635223600 : Action : Ajouter un arc
+2025-05-01T11:21:55.636763100 : Mode sélectionné : addEdge
+2025-05-01T11:21:57.332390100 : Arc décoré ajouté de N1 à N4 - Couleur : #808080
+2025-05-01T11:21:58.444405600 : Action : Ajouter un arc
+2025-05-01T11:21:58.444405600 : Mode sélectionné : addEdge
+2025-05-01T11:21:59.964736700 : Arc décoré ajouté de N3 à N4 - Couleur : #808080
+2025-05-01T11:22:02.817702200 : Chemin trouvé : N2 -> N1 -> N4
+2025-05-01T11:22:51.460211300 : Action : Ajouter un arc
+2025-05-01T11:22:51.460211300 : Mode sélectionné : addEdge
+2025-05-01T11:22:54.948306400 : Arc décoré ajouté de N0 à N4 - Couleur : #808080
+2025-05-01T11:23:12.724326300 : Chemin trouvé : N0 -> N4
+2025-05-01T11:23:23.740253700 : Action : Ajouter un nœud
+2025-05-01T11:23:23.741579500 : Mode sélectionné : addNode
+2025-05-01T11:23:24.444049300 : Nœud N5 décoré placé à : (43,2, 236,8) - Remplissage : LightBlue, Bordure : Black
+2025-05-01T11:23:25.732730200 : Action : Ajouter un arc
+2025-05-01T11:23:25.733736800 : Mode sélectionné : addEdge
+2025-05-01T11:23:27.268512500 : Arc décoré ajouté de N0 à N5 - Couleur : #808080
+2025-05-01T11:23:28.396489 : Action : Ajouter un arc
+2025-05-01T11:23:28.397008500 : Mode sélectionné : addEdge
+2025-05-01T11:23:29.716476200 : Arc décoré ajouté de N5 à N3 - Couleur : #808080
+2025-05-01T11:23:44.405434600 : Action : Ajouter un arc
+2025-05-01T11:23:44.405434600 : Mode sélectionné : addEdge
+2025-05-01T11:23:45.900592400 : Arc décoré ajouté de N5 à N1 - Couleur : #808080
+2025-05-01T11:23:54.220246400 : Chemin trouvé : Pas de chemin trouvé
+2025-05-01T11:24:09.070437800 : Action : Ajouter un nœud
+2025-05-01T11:24:09.070975700 : Mode sélectionné : addNode
+2025-05-01T11:24:11.436583300 : Nœud N6 décoré placé à : (308,0, 30,4) - Remplissage : LightBlue, Bordure : Black
+2025-05-01T11:24:12.523840900 : Action : Ajouter un arc
+2025-05-01T11:24:12.524855600 : Mode sélectionné : addEdge
+2025-05-01T11:24:14.275521300 : Arc décoré ajouté de N6 à N1 - Couleur : #808080
+2025-05-01T11:24:19.788878200 : Chemin trouvé : Pas de chemin trouvé
+2025-05-01T11:24:20.812388900 : Chemin trouvé : Pas de chemin trouvé
+2025-05-01T11:24:38.573339 : Chemin trouvé : N2 -> N0 -> N3
+2025-05-01T11:25:12.299888100 : Chemin trouvé : Pas de chemin trouvé
+2025-05-01T11:25:35.300491500 : Chemin trouvé : N0 -> N3
+2025-05-01T11:25:52.060690400 : Chemin trouvé : Pas de chemin trouvé
+2025-05-01T11:26:04.182012200 : Chemin trouvé : N2 -> N0 -> N5
+2025-05-01T11:26:37.460329500 : Chemin trouvé : Pas de chemin trouvé
+2025-05-01T11:26:42.068911 : Chemin trouvé : N0 -> N5
+2025-05-01T11:28:01.173346 : Action : Ajouter un nœud
+2025-05-01T11:28:01.173346 : Mode sélectionné : addNode
+2025-05-01T11:28:02.462211800 : Nœud N7 décoré placé à : (160,0, 7,2) - Remplissage : #FF6666, Bordure : Yellow
+2025-05-01T11:28:03.763724900 : Action : Ajouter un nœud
+2025-05-01T11:28:03.763724900 : Mode sélectionné : addNode
+2025-05-01T11:28:04.291713100 : Nœud N8 décoré placé à : (174,4, 307,2) - Remplissage : #FF6666, Bordure : Yellow
+2025-05-01T15:54:00.183069600 : Action : Ajouter un nœud
+2025-05-01T15:54:00.187070900 : Mode sélectionné : addNode
+2025-05-01T15:54:15.613969900 : Action : Ajouter un nœud
+2025-05-01T15:54:15.614990200 : Mode sélectionné : addNode
+2025-05-01T15:54:18.182440800 : Nœud N0 décoré placé à : (216,0, 117,6) - Remplissage : #FF6666, Bordure : #003300
+2025-05-01T15:54:34.869220500 : Action : Ajouter un nœud
+2025-05-01T15:54:34.870215200 : Mode sélectionné : addNode
+2025-05-01T15:54:35.910303 : Nœud N1 décoré placé à : (475,2, 281,6) - Remplissage : #1A0068, Bordure : #003300
+2025-05-01T15:54:41.493661300 : Action : Ajouter un nœud
+2025-05-01T15:54:41.494660800 : Mode sélectionné : addNode
+2025-05-01T15:54:42.565431700 : Nœud N2 décoré placé à : (556,8, 83,2) - Remplissage : #8099FF, Bordure : #003300
+2025-05-01T15:54:46.973470 : Action : Ajouter un nœud
+2025-05-01T15:54:46.973470 : Mode sélectionné : addNode
+2025-05-01T15:54:47.646454700 : Nœud N3 décoré placé à : (647,2, 200,0) - Remplissage : #8099FF, Bordure : #003300
+2025-05-01T15:54:50.565419400 : Action : Ajouter un arc
+2025-05-01T15:54:50.565419400 : Mode sélectionné : addEdge
+2025-05-01T15:54:53.201631 : Arc décoré ajouté de N0 à N1 - Couleur : #808080
+2025-05-01T15:55:06.044319400 : Action : Ajouter un arc
+2025-05-01T15:55:06.045778900 : Mode sélectionné : addEdge
+2025-05-01T15:55:07.685527500 : Arc décoré ajouté de N1 à N2 - Couleur : #1A4D1A
+2025-05-01T15:55:12.716841700 : Action : Ajouter un arc
+2025-05-01T15:55:12.718266700 : Mode sélectionné : addEdge
+2025-05-01T15:55:16.709545800 : Arc décoré ajouté de N0 à N2 - Couleur : Red
+2025-05-01T15:55:20.124952700 : Action : Ajouter un arc
+2025-05-01T15:55:20.125976700 : Mode sélectionné : addEdge
+2025-05-01T15:55:22.508400800 : Arc décoré ajouté de N2 à N3 - Couleur : Red
+2025-05-01T15:55:34.573848700 : Action : Ajouter un nœud
+2025-05-01T15:55:34.573848700 : Mode sélectionné : addNode
+2025-05-01T15:55:36.117713900 : Nœud N4 décoré placé à : (620,0, 301,6) - Remplissage : #8099FF, Bordure : #003300
+2025-05-01T15:55:44.244966500 : Action : Ajouter un arc
+2025-05-01T15:55:44.245969900 : Mode sélectionné : addEdge
+2025-05-01T15:55:47.701890200 : Arc décoré ajouté de N1 à N4 - Couleur : Red
+2025-05-01T15:55:49.189006800 : Action : Ajouter un arc
+2025-05-01T15:55:49.190058600 : Mode sélectionné : addEdge
+2025-05-01T15:55:51.037348200 : Arc décoré ajouté de N3 à N4 - Couleur : Red
+2025-05-01T15:56:17.908992300 : Chemin trouvé : N0 -> N1 -> N4
+2025-05-01T16:37:34.344781900 : Action : Ajouter un nœud
+2025-05-01T16:37:41.998387 : Action : Ajouter un nœud
+2025-05-01T16:37:54.053249900 : Action : Ajouter un nœud
+2025-05-01T16:37:57.950828900 : Action : Ajouter un nœud
+2025-05-01T16:37:59.716944800 : Action : Ajouter un arc
+2025-05-01T16:38:33.299088 : Action : Ajouter un nœud
+2025-05-01T16:38:39.542339100 : Action : Ajouter un nœud
+2025-05-01T16:38:42.950543400 : Action : Ajouter un nœud
+2025-05-01T16:41:05.495883 : Action : Ajouter un nœud
+2025-05-01T16:46:39.405070400 : Action : Ajouter un nœud
+2025-05-01T16:46:41.188367400 : Action : Ajouter un nœud
+2025-05-01T16:50:00.470175200 : Action : Ajouter un nœud
+2025-05-01T16:54:58.404517300 : Application initialized.
+2025-05-01T16:58:59.839900700 : Application initialized.
+2025-05-01T17:01:01.194874500 : Application initialized.
+2025-05-01T17:40:35.674025600 : Application initialized.
+2025-05-01T17:40:38.136081400 : Action : Ajouter un nœud
+2025-05-01T17:40:38.147831500 : Mode sélectionné : addNode
+2025-05-01T17:40:38.650735300 : Nœud N0 décoré placé à : (118,4, 72,0) - Remplissage : LightBlue, Bordure : Black
+2025-05-01T17:40:42.263612 : Annulation : nœud supprimé : N0
+2025-05-01T17:40:42.263612 : Dernière action annulée.
+2025-05-01T17:44:45.340370 : Action : Ajouter un nœud
+2025-05-01T17:44:45.343189200 : Mode sélectionné : addNode
+2025-05-01T17:44:46.109102700 : Nœud N1 décoré placé à : (464,0, 148,8) - Remplissage : LightBlue, Bordure : Black
+2025-05-01T17:44:48.412221 : Annulation : nœud supprimé : N1
+2025-05-01T17:44:48.417796 : Dernière action annulée.
+2025-05-01T17:46:17.166082400 : Erreur lors de l'ouverture : graph_data.txt (Le fichier spécifié est introuvable)
+2025-05-01T17:46:27.878329700 : Fichier enregistré avec succès.
+2025-05-01T17:46:46.269707400 : Action : Ajouter un nœud
+2025-05-01T17:46:46.269707400 : Mode sélectionné : addNode
+2025-05-01T17:46:47.674433500 : Nœud N2 décoré placé à : (460,0, 227,2) - Remplissage : LightBlue, Bordure : Black
+2025-05-01T17:46:49.528770400 : Action : Ajouter un nœud
+2025-05-01T17:46:49.533019800 : Mode sélectionné : addNode
+2025-05-01T17:46:50.737212900 : Nœud N3 décoré placé à : (592,0, 286,4) - Remplissage : LightBlue, Bordure : Black
+2025-05-01T17:46:52.622881700 : Fichier enregistré avec succès.
+2025-05-01T17:47:30.359945600 : Application initialized.
+2025-05-01T17:47:33.321656900 : Fichier chargé avec succès.
+2025-05-01T17:50:53.965861900 : Application initialized.
+2025-05-01T17:50:55.860491100 : Action : Ajouter un nœud
+2025-05-01T17:50:55.876657100 : Mode sélectionné : addNode
+2025-05-01T17:50:56.742212 : Nœud N0 décoré placé à : (228,8, 120,0) - Remplissage : LightBlue, Bordure : Black
+2025-05-01T17:50:58.485135900 : Annulation : nœud supprimé : N0
+2025-05-01T17:50:58.485135900 : Dernière action annulée.
+2025-05-01T17:51:58.782781500 : Action : Ajouter un nœud
+2025-05-01T17:51:58.797945400 : Mode sélectionné : addNode
+2025-05-01T17:51:59.432381200 : Nœud N1 décoré placé à : (392,0, 186,4) - Remplissage : LightBlue, Bordure : Black
+2025-05-01T17:52:00.401691100 : Action : Ajouter un nœud
+2025-05-01T17:52:00.404699900 : Mode sélectionné : addNode
+2025-05-01T17:52:00.994624100 : Nœud N2 décoré placé à : (508,0, 105,6) - Remplissage : LightBlue, Bordure : Black
+2025-05-01T17:52:03.191676500 : Annulation : nœud supprimé : N2
+2025-05-01T17:52:03.192781200 : Dernière action annulée.
+2025-05-01T17:56:31.955274400 : Application initialized.
+2025-05-01T17:56:34.990641200 : Action : Ajouter un nœud
+2025-05-01T17:56:35.011043700 : Mode sélectionné : addNode
+2025-05-01T17:56:35.682944900 : Nœud N0 décoré placé à : (371,2, 68,0) - Remplissage : LightBlue, Bordure : Black
+2025-05-01T17:56:37.389926700 : Annulation : nœud supprimé : N0
+2025-05-01T17:56:37.389926700 : Dernière action annulée.
+2025-05-01T17:56:42.523512600 : Aucune action à annuler.
+2025-05-01T17:56:53.111884100 : Aucune action à annuler.
+2025-05-01T17:59:20.279141800 : Application initialized.
+2025-05-01T17:59:22.236467600 : Action : Ajouter un nœud
+2025-05-01T17:59:22.256384 : Mode sélectionné : addNode
+2025-05-01T17:59:23.205117900 : Action : Ajouter un nœud
+2025-05-01T17:59:23.209122200 : Mode sélectionné : addNode
+2025-05-01T17:59:23.622724800 : Nœud N0 décoré placé à : (277,6, 101,6) - Remplissage : LightBlue, Bordure : Black
+2025-05-01T17:59:25.804157500 : Annulation : suppression du nœud N0
+2025-05-01T17:59:25.804157500 : Dernière action annulée.
+2025-05-01T17:59:31.923965 : Action : Ajouter un nœud
+2025-05-01T17:59:31.929013500 : Mode sélectionné : addNode
+2025-05-01T17:59:32.604464100 : Nœud N0 décoré placé à : (292,8, 90,4) - Remplissage : LightBlue, Bordure : Black
+2025-05-01T17:59:33.813492200 : Action : Ajouter un nœud
+2025-05-01T17:59:33.817596600 : Mode sélectionné : addNode
+2025-05-01T17:59:34.494009700 : Nœud N1 décoré placé à : (472,0, 159,2) - Remplissage : LightBlue, Bordure : Black
+2025-05-01T17:59:35.532769100 : Action : Ajouter un arc
+2025-05-01T17:59:35.535759800 : Mode sélectionné : addEdge
+2025-05-01T17:59:37.446459900 : Arc décoré ajouté de N0 à N1 - Couleur : #808080
+2025-05-01T17:59:39.704654200 : Annulation : suppression du nœud N1
+2025-05-01T17:59:39.704654200 : Dernière action annulée.
+2025-05-01T17:59:52.876565 : Action : Ajouter un nœud
+2025-05-01T17:59:52.880572400 : Mode sélectionné : addNode
+2025-05-01T17:59:53.949607400 : Nœud N1 décoré placé à : (452,8, 67,2) - Remplissage : LightBlue, Bordure : Black
+2025-05-01T17:59:55.051235900 : Action : Ajouter un nœud
+2025-05-01T17:59:55.055242100 : Mode sélectionné : addNode
+2025-05-01T17:59:55.827918500 : Nœud N2 décoré placé à : (520,0, 176,0) - Remplissage : LightBlue, Bordure : Black
+2025-05-01T17:59:57.252295400 : Action : Ajouter un arc
+2025-05-01T17:59:57.256327 : Mode sélectionné : addEdge
+2025-05-01T17:59:59.755027300 : Arc décoré ajouté de N0 à N1 - Couleur : #808080
+2025-05-01T18:00:01.211666200 : Action : Ajouter un arc
+2025-05-01T18:00:01.215663700 : Mode sélectionné : addEdge
+2025-05-01T18:00:02.988404900 : Arc décoré ajouté de N1 à N2 - Couleur : #808080
+2025-05-01T18:00:04.773730100 : Fichier enregistré avec succès.
+2025-05-01T18:00:20.254792800 : Annulation : suppression du nœud N2
+2025-05-01T18:00:20.254792800 : Dernière action annulée.
+2025-05-01T18:00:29.502511800 : Annulation : suppression du nœud N1
+2025-05-01T18:00:29.503512700 : Dernière action annulée.
+2025-05-01T18:00:32.147753500 : Action : Ajouter un nœud
+2025-05-01T18:00:32.153160800 : Mode sélectionné : addNode
+2025-05-01T18:00:32.773169200 : Nœud N1 décoré placé à : (491,2, 49,6) - Remplissage : LightBlue, Bordure : Black
+2025-05-01T18:00:34.195370900 : Action : Ajouter un arc
+2025-05-01T18:00:34.198390800 : Mode sélectionné : addEdge
+2025-05-01T18:00:35.675394 : Arc décoré ajouté de N0 à N1 - Couleur : #808080
+2025-05-01T18:00:40.179017500 : Action : Ajouter un nœud
+2025-05-01T18:00:40.182505100 : Mode sélectionné : addNode
+2025-05-01T18:00:40.747158 : Nœud N2 décoré placé à : (572,8, 153,6) - Remplissage : LightBlue, Bordure : Black
+2025-05-01T18:00:41.986697400 : Action : Ajouter un arc
+2025-05-01T18:00:41.990515 : Mode sélectionné : addEdge
+2025-05-01T18:00:43.498406500 : Arc décoré ajouté de N1 à N2 - Couleur : #808080
+2025-05-01T18:00:52.374868900 : Annulation : suppression du nœud N2
+2025-05-01T18:00:52.374868900 : Dernière action annulée.
+2025-05-01T18:06:31.110270600 : Application initialized.
+2025-05-01T18:06:34.013024800 : Action : Ajouter un nœud
+2025-05-01T18:06:34.024874400 : Mode sélectionné : addNode
+2025-05-01T18:06:34.498431500 : Nœud N0 décoré placé à : (164,8, 41,6) - Remplissage : LightBlue, Bordure : Black
+2025-05-01T18:06:35.349447500 : Action : Ajouter un nœud
+2025-05-01T18:06:35.354471400 : Mode sélectionné : addNode
+2025-05-01T18:06:35.768706200 : Nœud N1 décoré placé à : (632,0, 200,0) - Remplissage : LightBlue, Bordure : Black
+2025-05-01T18:06:37.108918100 : Action : Ajouter un arc
+2025-05-01T18:06:37.112907700 : Mode sélectionné : addEdge
+2025-05-01T18:06:38.678673300 : Arc décoré ajouté de N0 à N1 - Couleur : #808080
+2025-05-01T18:06:39.765067100 : Action : Ajouter un nœud
+2025-05-01T18:06:39.768065500 : Mode sélectionné : addNode
+2025-05-01T18:06:40.436616800 : Nœud N2 décoré placé à : (667,2, 9,6) - Remplissage : LightBlue, Bordure : Black
+2025-05-01T18:06:41.444351400 : Action : Ajouter un arc
+2025-05-01T18:06:41.447478400 : Mode sélectionné : addEdge
+2025-05-01T18:06:43.045139900 : Arc décoré ajouté de N2 à N1 - Couleur : #808080
+2025-05-01T18:06:44.893382500 : Annulation : arc supprimé de N2 à N1
+2025-05-01T18:06:44.894394200 : Dernière action annulée.
+2025-05-01T18:06:56.738697600 : Annulation : suppression du nœud N2
+2025-05-01T18:06:56.739701700 : Dernière action annulée.
+2025-05-01T18:06:58.272707600 : Annulation : arc supprimé de N0 à N1
+2025-05-01T18:06:58.274174900 : Dernière action annulée.
+2025-05-01T18:07:00.304424600 : Annulation : suppression du nœud N1
+2025-05-01T18:07:00.305423800 : Dernière action annulée.
+2025-05-01T18:07:01.929489800 : Annulation : suppression du nœud N0
+2025-05-01T18:07:01.930566600 : Dernière action annulée.
+2025-05-01T18:07:04.012752900 : Action : Ajouter un nœud
+2025-05-01T18:07:04.015243400 : Mode sélectionné : addNode
+2025-05-01T18:07:04.670037300 : Nœud N0 décoré placé à : (182,4, 11,2) - Remplissage : LightBlue, Bordure : Black
+2025-05-01T18:07:06.219948800 : Action : Ajouter un nœud
+2025-05-01T18:07:06.225257300 : Mode sélectionné : addNode
+2025-05-01T18:07:06.798205900 : Nœud N1 décoré placé à : (248,8, 220,8) - Remplissage : LightBlue, Bordure : Black
+2025-05-01T18:07:12.085574400 : Action : Ajouter un arc
+2025-05-01T18:07:12.090669800 : Mode sélectionné : addEdge
+2025-05-01T18:07:13.980639100 : Arc décoré ajouté de N0 à N1 - Couleur : #808080
+2025-05-01T18:07:52.646328100 : Fichier enregistré avec succès.
+2025-05-01T18:08:22.060778 : Annulation : arc supprimé de N0 à N1
+2025-05-01T18:08:22.066762300 : Dernière action annulée.
+2025-05-01T18:08:35.676299700 : Action : Ajouter un nœud
+2025-05-01T18:08:35.680798700 : Mode sélectionné : addNode
+2025-05-01T18:08:36.963719300 : Nœud N2 décoré placé à : (191,2, 15,2) - Remplissage : LightBlue, Bordure : Black
+2025-05-01T18:08:39.920720300 : Annulation : suppression du nœud N2
+2025-05-01T18:08:39.921725800 : Dernière action annulée.
+2025-05-01T18:08:41.160542400 : Annulation : suppression du nœud N1
+2025-05-01T18:08:41.162037400 : Dernière action annulée.
+2025-05-01T18:08:42.137017800 : Annulation : suppression du nœud N0
+2025-05-01T18:08:42.137017800 : Dernière action annulée.
+2025-05-01T18:08:43.246623800 : Fichier enregistré avec succès.
+2025-05-01T18:08:44.156051200 : Action : Ajouter un nœud
+2025-05-01T18:08:44.161150800 : Mode sélectionné : addNode
+2025-05-01T18:08:44.844850200 : Nœud N0 décoré placé à : (206,4, 148,0) - Remplissage : LightBlue, Bordure : Black
+2025-05-01T18:08:45.708350500 : Action : Ajouter un nœud
+2025-05-01T18:08:45.713242 : Mode sélectionné : addNode
+2025-05-01T18:08:46.572143200 : Nœud N1 décoré placé à : (503,2, 225,6) - Remplissage : LightBlue, Bordure : Black
+2025-05-01T18:08:47.636351 : Action : Ajouter un nœud
+2025-05-01T18:08:47.640355500 : Mode sélectionné : addNode
+2025-05-01T18:08:48.660371600 : Nœud N2 décoré placé à : (533,6, 134,4) - Remplissage : LightBlue, Bordure : Black
+2025-05-01T18:08:49.722605400 : Action : Ajouter un arc
+2025-05-01T18:08:49.725615900 : Mode sélectionné : addEdge
+2025-05-01T18:08:51.331858700 : Arc décoré ajouté de N0 à N1 - Couleur : #808080
+2025-05-01T18:08:52.195458700 : Action : Ajouter un arc
+2025-05-01T18:08:52.198737300 : Mode sélectionné : addEdge
+2025-05-01T18:08:53.876830500 : Arc décoré ajouté de N2 à N1 - Couleur : #808080
+2025-05-01T18:08:56.721666500 : Fichier enregistré avec succès.
+2025-05-01T18:18:32.683791900 : Application initialized.
+2025-05-01T18:18:36.251424600 : Action : Ajouter un nœud
+2025-05-01T18:18:36.261561200 : Mode sélectionné : addNode
+2025-05-01T18:18:37.016516200 : Nœud N0 décoré placé à : (221,6, 74,4) - Remplissage : LightBlue, Bordure : Black
+2025-05-01T18:18:38.004928 : Action : Ajouter un nœud
+2025-05-01T18:18:38.010202 : Mode sélectionné : addNode
+2025-05-01T18:18:38.702239600 : Nœud N1 décoré placé à : (510,4, 293,6) - Remplissage : LightBlue, Bordure : Black
+2025-05-01T18:18:39.636705300 : Action : Ajouter un arc
+2025-05-01T18:18:39.641701300 : Mode sélectionné : addEdge
+2025-05-01T18:18:41.495548 : Arc décoré ajouté de N0 à N1 - Couleur : #808080
+2025-05-01T18:18:42.556446 : Action : Ajouter un nœud
+2025-05-01T18:18:42.560719400 : Mode sélectionné : addNode
+2025-05-01T18:18:43.341772800 : Nœud N2 décoré placé à : (624,0, 100,0) - Remplissage : LightBlue, Bordure : Black
+2025-05-01T18:18:44.579266200 : Action : Ajouter un arc
+2025-05-01T18:18:44.582271100 : Mode sélectionné : addEdge
+2025-05-01T18:18:46.653162400 : Arc décoré ajouté de N2 à N1 - Couleur : #808080
+2025-05-01T18:18:52.646978300 : Fichier enregistré avec succès.
+2025-05-01T18:18:54.387215900 : Annulation : arc supprimé de N2 à N1
+2025-05-01T18:18:54.387215900 : Dernière action annulée.
+2025-05-01T18:19:49.971137700 : Action : Ajouter un arc
+2025-05-01T18:19:49.971137700 : Mode sélectionné : addEdge
+2025-05-01T18:19:51.712994700 : Arc décoré ajouté de N0 à N1 - Couleur : #808080
+2025-05-01T18:19:52.706318600 : Action : Ajouter un arc
+2025-05-01T18:19:52.706318600 : Mode sélectionné : addEdge
+2025-05-01T18:19:54.226723900 : Arc décoré ajouté de N2 à N1 - Couleur : #808080
+2025-05-01T18:19:55.530285700 : Action : Ajouter un nœud
+2025-05-01T18:19:55.533312400 : Mode sélectionné : addNode
+2025-05-01T18:19:56.516161600 : Nœud N3 décoré placé à : (393,6, 28,0) - Remplissage : LightBlue, Bordure : Black
+2025-05-01T18:19:57.603520500 : Action : Ajouter un arc
+2025-05-01T18:19:57.606578700 : Mode sélectionné : addEdge
+2025-05-01T18:19:59.251639400 : Arc décoré ajouté de N3 à N2 - Couleur : #808080
+2025-05-01T18:20:01.056909900 : Fichier enregistré avec succès.
+2025-05-01T18:25:21.446234300 : Application initialized.
+2025-05-01T18:25:24.887455700 : Action : Ajouter un nœud
+2025-05-01T18:25:24.898366200 : Mode sélectionné : addNode
+2025-05-01T18:25:25.452907700 : Nœud N0 décoré placé à : (236,8, 101,6) - Remplissage : LightBlue, Bordure : Black
+2025-05-01T18:25:26.486809100 : Action : Ajouter un nœud
+2025-05-01T18:25:26.489220900 : Mode sélectionné : addNode
+2025-05-01T18:25:26.906158700 : Nœud N1 décoré placé à : (391,2, 227,2) - Remplissage : LightBlue, Bordure : Black
+2025-05-01T18:25:27.792947 : Action : Ajouter un nœud
+2025-05-01T18:25:27.796966 : Mode sélectionné : addNode
+2025-05-01T18:25:28.504596 : Nœud N2 décoré placé à : (500,8, 65,6) - Remplissage : LightBlue, Bordure : Black
+2025-05-01T18:25:29.471434 : Action : Ajouter un arc
+2025-05-01T18:25:29.475440800 : Mode sélectionné : addEdge
+2025-05-01T18:25:31.011204500 : Arc décoré ajouté [E0] de N0 à N1 - Couleur : #808080
+2025-05-01T18:25:31.783792200 : Action : Ajouter un arc
+2025-05-01T18:25:31.787820400 : Mode sélectionné : addEdge
+2025-05-01T18:25:33.656027500 : Arc décoré ajouté [E1] de N1 à N2 - Couleur : #808080
+2025-05-01T18:25:35.146087700 : Fichier enregistré avec succès.
+2025-05-01T18:25:51.996317400 : Annulation : arc supprimé de N1 à N2
+2025-05-01T18:25:51.996317400 : Dernière action annulée.
+2025-05-01T18:32:53.536401700 : Application initialized.
+2025-05-01T18:32:57.075347200 : Action : Ajouter un nœud
+2025-05-01T18:32:57.091415600 : Mode sélectionné : addNode
+2025-05-01T18:32:57.596907700 : Nœud N0 décoré placé à : (253,6, 155,2) - Remplissage : LightBlue, Bordure : Black
+2025-05-01T18:32:58.498579900 : Action : Ajouter un nœud
+2025-05-01T18:32:58.501578400 : Mode sélectionné : addNode
+2025-05-01T18:32:59.099192300 : Nœud N1 décoré placé à : (484,0, 217,6) - Remplissage : LightBlue, Bordure : Black
+2025-05-01T18:33:00.946804300 : Action : Ajouter un arc
+2025-05-01T18:33:00.950801600 : Mode sélectionné : addEdge
+2025-05-01T18:33:02.629858200 : Arc décoré ajouté [E0] de N0 à N1 - Couleur : #808080
+2025-05-01T18:33:04.708124400 : Fichier enregistré avec succès.
+2025-05-01T18:33:28.243144 : Action : Ajouter un nœud
+2025-05-01T18:33:28.248145700 : Mode sélectionné : addNode
+2025-05-01T18:33:29.379106900 : Nœud N2 décoré placé à : (558,4, 132,0) - Remplissage : LightBlue, Bordure : Black
+2025-05-01T18:33:30.419377900 : Action : Ajouter un arc
+2025-05-01T18:33:30.421860500 : Mode sélectionné : addEdge
+2025-05-01T18:33:31.763691300 : Arc décoré ajouté [E1] de N2 à N1 - Couleur : #808080
+2025-05-01T18:33:33.529475200 : Annulation : arc supprimé de N2 à N1
+2025-05-01T18:33:33.530487100 : Dernière action annulée.
+2025-05-01T18:34:08.919792 : Application initialized.
+2025-05-01T18:34:12.162974400 : Action : Ajouter un nœud
+2025-05-01T18:34:12.174519900 : Mode sélectionné : addNode
+2025-05-01T18:34:12.592330100 : Nœud N0 décoré placé à : (288,8, 181,6) - Remplissage : LightBlue, Bordure : Black
+2025-05-01T18:34:13.266721400 : Action : Ajouter un nœud
+2025-05-01T18:34:13.269733400 : Mode sélectionné : addNode
+2025-05-01T18:34:13.619968300 : Nœud N1 décoré placé à : (368,8, 207,2) - Remplissage : LightBlue, Bordure : Black
+2025-05-01T18:34:14.434715800 : Action : Ajouter un nœud
+2025-05-01T18:34:14.439551800 : Mode sélectionné : addNode
+2025-05-01T18:34:14.811452200 : Nœud N2 décoré placé à : (564,0, 172,0) - Remplissage : LightBlue, Bordure : Black
+2025-05-01T18:34:16.578300100 : Action : Ajouter un arc
+2025-05-01T18:34:16.582772600 : Mode sélectionné : addEdge
+2025-05-01T18:34:18.007061 : Arc décoré ajouté [E0] de N0 à N1 - Couleur : #808080
+2025-05-01T18:34:19.155310100 : Action : Ajouter un arc
+2025-05-01T18:34:19.158520100 : Mode sélectionné : addEdge
+2025-05-01T18:34:20.970702100 : Arc décoré ajouté [E1] de N1 à N2 - Couleur : #808080
+2025-05-01T18:34:23.231229 : Fichier enregistré avec succès.
+2025-05-01T18:34:34.686662800 : Fichier enregistré avec succès.
+2025-05-01T18:34:51.663548300 : Annulation : arc supprimé de N1 à N2
+2025-05-01T18:34:51.663548300 : Dernière action annulée.
+2025-05-01T18:40:05.913623500 : Application initialized.
+2025-05-01T18:40:09.061940900 : Action : Ajouter un nœud
+2025-05-01T18:40:09.072469 : Mode sélectionné : addNode
+2025-05-01T18:40:09.464732200 : Nœud N0 décoré placé à : (179,2, 140,8) - Remplissage : LightBlue, Bordure : Black
+2025-05-01T18:40:10.142216600 : Action : Ajouter un nœud
+2025-05-01T18:40:10.145255100 : Mode sélectionné : addNode
+2025-05-01T18:40:10.504079500 : Nœud N1 décoré placé à : (375,2, 214,4) - Remplissage : LightBlue, Bordure : Black
+2025-05-01T18:40:11.327091400 : Action : Ajouter un nœud
+2025-05-01T18:40:11.331084400 : Mode sélectionné : addNode
+2025-05-01T18:40:11.679731 : Nœud N2 décoré placé à : (624,0, 164,8) - Remplissage : LightBlue, Bordure : Black
+2025-05-01T18:40:12.494995100 : Action : Ajouter un arc
+2025-05-01T18:40:12.499028400 : Mode sélectionné : addEdge
+2025-05-01T18:40:13.809405 : Arc décoré ajouté [E0] de N0 à N1 - Couleur : #808080
+2025-05-01T18:40:14.831339400 : Action : Ajouter un arc
+2025-05-01T18:40:14.834461800 : Mode sélectionné : addEdge
+2025-05-01T18:40:16.415178600 : Arc décoré ajouté [E1] de N1 à N2 - Couleur : #808080
+2025-05-01T18:40:18.348617900 : Fichier enregistré avec succès.
+2025-05-01T18:40:33.324119600 : Annulation : arc supprimé de N1 à N2
+2025-05-01T18:40:33.325089700 : Dernière action annulée.
+2025-05-01T18:43:41.976689900 : Application initialized.
+2025-05-01T18:43:50.633453300 : Application initialized.
+2025-05-01T18:43:53.284554900 : Action : Ajouter un nœud
+2025-05-01T18:43:53.293944400 : Mode sélectionné : addNode
+2025-05-01T18:43:53.685461900 : Nœud N0 décoré placé à : (240,8, 212,8) - Remplissage : LightBlue, Bordure : Black
+2025-05-01T18:43:54.436771 : Action : Ajouter un nœud
+2025-05-01T18:43:54.438768500 : Mode sélectionné : addNode
+2025-05-01T18:43:54.813091100 : Nœud N1 décoré placé à : (457,6, 197,6) - Remplissage : LightBlue, Bordure : Black
+2025-05-01T18:43:55.588719900 : Action : Ajouter un arc
+2025-05-01T18:43:55.590221800 : Mode sélectionné : addEdge
+2025-05-01T18:43:57.366725900 : Arc décoré ajouté [E0] de N0 à N1 - Couleur : #808080
+2025-05-01T18:43:58.181066600 : Action : Ajouter un nœud
+2025-05-01T18:43:58.185004800 : Mode sélectionné : addNode
+2025-05-01T18:43:58.596874600 : Nœud N2 décoré placé à : (529,6, 175,2) - Remplissage : LightBlue, Bordure : Black
+2025-05-01T18:43:59.420538400 : Action : Ajouter un arc
+2025-05-01T18:43:59.423038 : Mode sélectionné : addEdge
+2025-05-01T18:44:00.947693400 : Arc décoré ajouté [E1] de N1 à N2 - Couleur : #808080
+2025-05-01T18:44:02.735558200 : Annulation : arc supprimé de N1 à N2
+2025-05-01T18:44:02.736557200 : Dernière action annulée.
+2025-05-01T18:45:25.179004300 : Application initialized.
+2025-05-01T18:45:27.339665500 : Action : Ajouter un nœud
+2025-05-01T18:45:27.379940600 : Mode sélectionné : addNode
+2025-05-01T18:45:27.696744300 : Nœud N0 décoré placé à : (167,2, 155,2) - Remplissage : LightBlue, Bordure : Black
+2025-05-01T18:45:28.469035700 : Action : Ajouter un nœud
+2025-05-01T18:45:28.476639100 : Mode sélectionné : addNode
+2025-05-01T18:45:28.884413600 : Nœud N1 décoré placé à : (362,4, 188,8) - Remplissage : LightBlue, Bordure : Black
+2025-05-01T18:45:29.899737600 : Action : Ajouter un arc
+2025-05-01T18:45:29.902776100 : Mode sélectionné : addEdge
+2025-05-01T18:45:31.348683700 : Arc décoré ajouté [E0] de N0 à N1 - Couleur : #808080
+2025-05-01T18:45:32.883658300 : Action : Ajouter un nœud
+2025-05-01T18:45:32.897351100 : Mode sélectionné : addNode
+2025-05-01T18:45:33.716232800 : Nœud N2 décoré placé à : (387,2, 104,0) - Remplissage : LightBlue, Bordure : Black
+2025-05-01T18:45:34.787915100 : Action : Ajouter un arc
+2025-05-01T18:45:34.802411100 : Mode sélectionné : addEdge
+2025-05-01T18:45:36.014075 : Arc décoré ajouté [E1] de N2 à N1 - Couleur : #808080
+2025-05-01T18:45:38.810664500 : Annulation : arc supprimé de N2 à N1
+2025-05-01T18:45:38.812176800 : Dernière action annulée.
+2025-05-01T18:46:59.937779300 : Application initialized.
+2025-05-01T18:47:02.410990700 : Action : Ajouter un nœud
+2025-05-01T18:47:02.420719100 : Mode sélectionné : addNode
+2025-05-01T18:47:02.722711500 : Nœud N0 décoré placé à : (381,6, 203,2) - Remplissage : LightBlue, Bordure : Black
+2025-05-01T18:47:03.419736800 : Action : Ajouter un nœud
+2025-05-01T18:47:03.428641500 : Mode sélectionné : addNode
+2025-05-01T18:47:03.970825700 : Nœud N1 décoré placé à : (676,0, 167,2) - Remplissage : LightBlue, Bordure : Black
+2025-05-01T18:47:05.323794600 : Action : Ajouter un nœud
+2025-05-01T18:47:05.332663700 : Mode sélectionné : addNode
+2025-05-01T18:47:06.020962200 : Nœud N2 décoré placé à : (602,4, 360,8) - Remplissage : LightBlue, Bordure : Black
+2025-05-01T18:47:06.939784600 : Action : Ajouter un arc
+2025-05-01T18:47:06.942800300 : Mode sélectionné : addEdge
+2025-05-01T18:47:08.381060 : Arc décoré ajouté [E0] de N0 à N2 - Couleur : #808080
+2025-05-01T18:47:09.499778700 : Action : Ajouter un arc
+2025-05-01T18:47:09.503945300 : Mode sélectionné : addEdge
+2025-05-01T18:47:10.996073800 : Arc décoré ajouté [E1] de N1 à N2 - Couleur : #808080
+2025-05-01T18:47:12.756255600 : Fichier enregistré avec succès.
+2025-05-01T18:47:26.838116400 : Fichier enregistré avec succès.
+2025-05-01T18:49:52.532414800 : Application initialized.
+2025-05-01T18:49:55.274268300 : Action : Ajouter un nœud
+2025-05-01T18:49:55.296271100 : Mode sélectionné : addNode
+2025-05-01T18:49:55.628568 : Nœud N0 décoré placé à : (300,0, 166,4) - Remplissage : LightBlue, Bordure : Black
+2025-05-01T18:49:56.850066 : Action : Ajouter un nœud
+2025-05-01T18:49:56.853062800 : Mode sélectionné : addNode
+2025-05-01T18:49:57.403111200 : Nœud N1 décoré placé à : (492,8, 96,8) - Remplissage : LightBlue, Bordure : Black
+2025-05-01T18:49:58.402897500 : Action : Ajouter un nœud
+2025-05-01T18:49:58.412350 : Mode sélectionné : addNode
+2025-05-01T18:49:59.017578600 : Nœud N2 décoré placé à : (649,6, 235,2) - Remplissage : LightBlue, Bordure : Black
+2025-05-01T18:50:00.057171600 : Action : Ajouter un arc
+2025-05-01T18:50:00.069941900 : Mode sélectionné : addEdge
+2025-05-01T18:50:02.602494200 : Action : Ajouter un arc
+2025-05-01T18:50:02.617105400 : Mode sélectionné : addEdge
+2025-05-01T18:50:07.785773700 : Action : Ajouter un arc
+2025-05-01T18:50:07.787771700 : Mode sélectionné : addEdge
+2025-05-01T18:50:10.099048500 : Action : Ajouter un arc
+2025-05-01T18:50:10.106504300 : Mode sélectionné : addEdge
+2025-05-01T18:52:03.044108700 : Application initialized.
+2025-05-01T18:52:05.688997500 : Action : Ajouter un nœud
+2025-05-01T18:52:05.708992600 : Mode sélectionné : addNode
+2025-05-01T18:52:06.022425400 : Nœud N0 décoré placé à : (180,0, 186,4) - Remplissage : LightBlue, Bordure : Black
+2025-05-01T18:52:06.857546900 : Action : Ajouter un nœud
+2025-05-01T18:52:06.882089 : Mode sélectionné : addNode
+2025-05-01T18:52:07.242180400 : Nœud N1 décoré placé à : (608,8, 202,4) - Remplissage : LightBlue, Bordure : Black
+2025-05-01T18:52:08.801553900 : Action : Ajouter un nœud
+2025-05-01T18:52:08.813143200 : Mode sélectionné : addNode
+2025-05-01T18:52:09.226188500 : Nœud N2 décoré placé à : (380,0, 121,6) - Remplissage : LightBlue, Bordure : Black
+2025-05-01T18:52:10.153120800 : Action : Ajouter un arc
+2025-05-01T18:52:10.163742700 : Mode sélectionné : addEdge
+2025-05-01T18:52:11.596043200 : Arc décoré ajouté [E0] de N0 à N2 - Couleur : #808080
+2025-05-01T18:52:12.625629500 : Action : Ajouter un arc
+2025-05-01T18:52:12.639715 : Mode sélectionné : addEdge
+2025-05-01T18:52:14.642304200 : Arc décoré ajouté [E1] de N2 à N1 - Couleur : #808080
+2025-05-01T18:52:16.792972500 : Dernière action annulée.
+2025-05-01T18:52:18.904300500 : Annulation : arc supprimé [E1] de N2 à N1
+2025-05-01T18:52:18.905295500 : Dernière action annulée.
+2025-05-01T18:52:22.336571300 : Action : Ajouter un arc
+2025-05-01T18:52:22.350411100 : Mode sélectionné : addEdge
+2025-05-01T18:52:23.777052300 : Arc décoré ajouté [E1] de N2 à N0 - Couleur : #808080
+2025-05-01T18:52:24.888748200 : Action : Ajouter un arc
+2025-05-01T18:52:24.899333500 : Mode sélectionné : addEdge
+2025-05-01T18:52:26.105592200 : Arc décoré ajouté [E2] de N2 à N1 - Couleur : #808080
+2025-05-01T18:52:27.796375800 : Dernière action annulée.
+2025-05-01T18:53:35.172798400 : Annulation : arc supprimé [E3] de N2 à N1
+2025-05-01T18:53:35.173810200 : Dernière action annulée.
+2025-05-01T18:56:26.624174700 : Action : Ajouter un nœud
+2025-05-01T18:56:27.082890300 : Mode sélectionné : addNode
+2025-05-01T18:56:27.096442300 : Nœud N3 décoré placé à : (422,4, 292,8) - Remplissage : LightBlue, Bordure : Black
+2025-05-01T18:56:28.068414400 : Action : Ajouter un arc
+2025-05-01T18:56:28.616641600 : Mode sélectionné : addEdge
+2025-05-01T18:56:29.768059500 : Arc décoré ajouté [E2] de N0 à N2 - Couleur : #808080
+2025-05-01T18:56:30.686970700 : Action : Ajouter un arc
+2025-05-01T18:56:30.840517800 : Mode sélectionné : addEdge
+2025-05-01T18:56:32.097203500 : Arc décoré ajouté [E3] de N2 à N3 - Couleur : #808080
+2025-05-01T18:56:33.015566200 : Action : Ajouter un arc
+2025-05-01T18:56:33.148298600 : Mode sélectionné : addEdge
+2025-05-01T18:56:36.368661300 : Arc décoré ajouté [E4] de N3 à N1 - Couleur : #808080
+2025-05-01T18:56:38.516221100 : Dernière action annulée.
+2025-05-01T18:56:40.716161400 : Annulation : arc supprimé [E6] de N3 à N1
+2025-05-01T18:56:40.717169400 : Dernière action annulée.
+2025-05-01T18:57:03.655677800 : Action : Ajouter un arc
+2025-05-01T18:57:03.657684700 : Mode sélectionné : addEdge
+2025-05-01T18:57:05.143565400 : Arc décoré ajouté [E4] de N0 à N3 - Couleur : #808080
+2025-05-01T18:57:06.075650100 : Action : Ajouter un arc
+2025-05-01T18:57:06.075650100 : Mode sélectionné : addEdge
+2025-05-01T18:57:07.831374800 : Arc décoré ajouté [E5] de N3 à N2 - Couleur : #808080
+2025-05-01T18:57:08.848820500 : Action : Ajouter un arc
+2025-05-01T18:57:08.912300500 : Mode sélectionné : addEdge
+2025-05-01T18:57:11.215438900 : Arc décoré ajouté [E6] de N2 à N1 - Couleur : #808080
+2025-05-01T18:57:12.907563100 : Fichier enregistré avec succès.
+2025-05-01T18:59:45.387147500 : Dernière action annulée.
+2025-05-01T18:59:47.482821900 : Annulation : arc supprimé [E9] de N2 à N1
+2025-05-01T18:59:47.484076500 : Dernière action annulée.
+2025-05-01T19:01:56.374949200 : Dernière action annulée.
+2025-05-01T19:01:57.730295 : Annulation : arc supprimé [E8] de N3 à N2
+2025-05-01T19:01:57.731495400 : Dernière action annulée.
+2025-05-01T19:01:59.040777 : Dernière action annulée.
+2025-05-01T19:02:00.560991400 : Annulation : arc supprimé [E7] de N0 à N3
+2025-05-01T19:02:00.560991400 : Dernière action annulée.
+2025-05-01T19:02:01.802318600 : Dernière action annulée.
+2025-05-01T19:02:03.504677500 : Annulation : arc supprimé [E5] de N2 à N3
+2025-05-01T19:02:03.505708200 : Dernière action annulée.
+2025-05-01T19:02:04.648485900 : Dernière action annulée.
+2025-05-01T19:02:45.976069 : Application initialized.
+2025-05-01T19:02:49.260494100 : Action : Ajouter un nœud
+2025-05-01T19:02:49.269342200 : Mode sélectionné : addNode
+2025-05-01T19:02:49.617546200 : Nœud N0 décoré placé à : (336,0, 168,8) - Remplissage : LightBlue, Bordure : Black
+2025-05-01T19:02:50.411970300 : Action : Ajouter un nœud
+2025-05-01T19:02:50.415968900 : Mode sélectionné : addNode
+2025-05-01T19:02:50.732705200 : Nœud N1 décoré placé à : (192,8, 206,4) - Remplissage : LightBlue, Bordure : Black
+2025-05-01T19:02:51.428125300 : Action : Ajouter un nœud
+2025-05-01T19:02:51.438845400 : Mode sélectionné : addNode
+2025-05-01T19:02:52.022244500 : Nœud N2 décoré placé à : (127,2, 108,8) - Remplissage : LightBlue, Bordure : Black
+2025-05-01T19:02:53.388824500 : Action : Ajouter un arc
+2025-05-01T19:02:53.396005800 : Mode sélectionné : addEdge
+2025-05-01T19:02:55.302428700 : Arc décoré ajouté [E0] de N0 à N2 - Couleur : #808080
+2025-05-01T19:02:56.067843900 : Action : Ajouter un arc
+2025-05-01T19:02:56.073528300 : Mode sélectionné : addEdge
+2025-05-01T19:02:57.381344700 : Arc décoré ajouté [E1] de N2 à N1 - Couleur : #808080
+2025-05-01T19:02:59.688025500 : 🔁 Exécution de undo stack...
+2025-05-01T19:02:59.689024500 : Dernière action annulée.
+2025-05-01T19:03:01.289655 : 🔁 Exécution de undo stack...
+2025-05-01T19:03:01.291648300 : Annulation : arc supprimé [E1] de N2 à N1
+2025-05-01T19:03:01.291648300 : Dernière action annulée.
+2025-05-01T19:03:04.321644300 : 🔁 Exécution de undo stack...
+2025-05-01T19:03:04.322718100 : Dernière action annulée.
+2025-05-01T19:03:35.281765200 : Application initialized.
+2025-05-01T19:03:37.580694900 : Action : Ajouter un nœud
+2025-05-01T19:03:37.599204900 : Mode sélectionné : addNode
+2025-05-01T19:03:38.077691600 : Nœud N0 décoré placé à : (178,4, 137,6) - Remplissage : LightBlue, Bordure : Black
+2025-05-01T19:03:39.483352 : Annulation : suppression du nœud N0
+2025-05-01T19:03:39.484374 : Dernière action annulée.
+2025-05-01T19:03:40.928143400 : Action : Ajouter un nœud
+2025-05-01T19:03:40.931138100 : Mode sélectionné : addNode
+2025-05-01T19:03:41.197118300 : Nœud N0 décoré placé à : (134,4, 116,8) - Remplissage : LightBlue, Bordure : Black
+2025-05-01T19:03:42.285073 : Action : Ajouter un nœud
+2025-05-01T19:03:42.300486200 : Mode sélectionné : addNode
+2025-05-01T19:03:42.541301700 : Nœud N1 décoré placé à : (248,0, 261,6) - Remplissage : LightBlue, Bordure : Black
+2025-05-01T19:03:44.008523700 : Annulation : suppression du nœud N1
+2025-05-01T19:03:44.009838100 : Dernière action annulée.
+2025-05-01T19:03:46.789360800 : Action : Ajouter un nœud
+2025-05-01T19:03:46.798086300 : Mode sélectionné : addNode
+2025-05-01T19:03:47.301372700 : Nœud N1 décoré placé à : (350,4, 89,6) - Remplissage : LightBlue, Bordure : Black
+2025-05-01T19:03:48.283886500 : Action : Ajouter un nœud
+2025-05-01T19:03:48.295964700 : Mode sélectionné : addNode
+2025-05-01T19:03:48.630107900 : Nœud N2 décoré placé à : (328,0, 292,8) - Remplissage : LightBlue, Bordure : Black
+2025-05-01T19:03:49.716207400 : Action : Ajouter un arc
+2025-05-01T19:03:49.720824400 : Mode sélectionné : addEdge
+2025-05-01T19:03:51.087657700 : Arc décoré ajouté [E0] de N0 à N1 - Couleur : #808080
+2025-05-01T19:03:52.628280200 : Annulation : arc supprimé de N0 à N1
+2025-05-01T19:03:52.628280200 : Dernière action annulée.
+2025-05-01T19:03:54.813268100 : Action : Ajouter un arc
+2025-05-01T19:03:54.817273100 : Mode sélectionné : addEdge
+2025-05-01T19:03:56.101129100 : Arc décoré ajouté [E0] de N0 à N1 - Couleur : #808080
+2025-05-01T19:03:56.805389 : Action : Ajouter un arc
+2025-05-01T19:03:56.815546800 : Mode sélectionné : addEdge
+2025-05-01T19:03:58.725095400 : Arc décoré ajouté [E1] de N1 à N2 - Couleur : #808080
+2025-05-01T19:04:00.625818600 : Annulation : arc supprimé de N1 à N2
+2025-05-01T19:04:00.626819200 : Dernière action annulée.
+2025-05-01T19:04:07.226604100 : Annulation : arc supprimé de N0 à N1
+2025-05-01T19:04:07.226604100 : Dernière action annulée.
+2025-05-01T19:04:08.647694800 : Annulation : suppression du nœud N2
+2025-05-01T19:04:08.647694800 : Dernière action annulée.
+2025-05-01T19:04:10.057940600 : Annulation : suppression du nœud N1
+2025-05-01T19:04:10.057940600 : Dernière action annulée.
+2025-05-01T19:04:11.286473600 : Annulation : suppression du nœud N0
+2025-05-01T19:04:11.287783800 : Dernière action annulée.
+2025-05-01T19:04:13.436913500 : Action : Ajouter un nœud
+2025-05-01T19:04:13.440478600 : Mode sélectionné : addNode
+2025-05-01T19:04:14.300997500 : Nœud N0 décoré placé à : (213,6, 136,0) - Remplissage : LightBlue, Bordure : Black
+2025-05-01T19:04:15.148662400 : Action : Ajouter un nœud
+2025-05-01T19:04:15.153679800 : Mode sélectionné : addNode
+2025-05-01T19:04:15.622258600 : Nœud N1 décoré placé à : (452,8, 184,0) - Remplissage : LightBlue, Bordure : Black
+2025-05-01T19:04:17.592331600 : Annulation : suppression du nœud N1
+2025-05-01T19:04:17.593329100 : Dernière action annulée.
+2025-05-01T19:04:20.004077100 : Action : Ajouter un nœud
+2025-05-01T19:04:20.012104 : Mode sélectionné : addNode
+2025-05-01T19:04:20.461100800 : Nœud N1 décoré placé à : (469,6, 167,2) - Remplissage : LightBlue, Bordure : Black
+2025-05-01T19:04:21.260579600 : Action : Ajouter un arc
+2025-05-01T19:04:21.270112600 : Mode sélectionné : addEdge
+2025-05-01T19:04:22.708556500 : Arc décoré ajouté [E0] de N0 à N1 - Couleur : #808080
+2025-05-01T19:04:24.529157800 : Annulation : arc supprimé de N0 à N1
+2025-05-01T19:04:24.529157800 : Dernière action annulée.
+2025-05-01T19:04:26.996987900 : Action : Ajouter un nœud
+2025-05-01T19:04:27.025402100 : Mode sélectionné : addNode
+2025-05-01T19:04:27.516950400 : Nœud N2 décoré placé à : (446,4, 22,4) - Remplissage : LightBlue, Bordure : Black
+2025-05-01T19:04:28.533082400 : Action : Ajouter un arc
+2025-05-01T19:04:28.548094700 : Mode sélectionné : addEdge
+2025-05-01T19:04:29.894036600 : Arc décoré ajouté [E0] de N0 à N1 - Couleur : #808080
+2025-05-01T19:04:30.596705800 : Action : Ajouter un arc
+2025-05-01T19:04:30.609060400 : Mode sélectionné : addEdge
+2025-05-01T19:04:32.197253100 : Arc décoré ajouté [E1] de N2 à N1 - Couleur : #808080
+2025-05-01T19:04:33.697168700 : Annulation : arc supprimé de N2 à N1
+2025-05-01T19:04:33.697168700 : Dernière action annulée.
+2025-05-01T19:04:36.752817700 : Annulation : arc supprimé de N0 à N1
+2025-05-01T19:04:36.753814 : Dernière action annulée.
+2025-05-01T19:04:38.304905400 : Annulation : suppression du nœud N2
+2025-05-01T19:04:38.304905400 : Dernière action annulée.
+2025-05-01T19:05:37.884538700 : Action : Ajouter un nœud
+2025-05-01T19:05:37.890193800 : Mode sélectionné : addNode
+2025-05-01T19:05:38.469605600 : Nœud N2 décoré placé à : (308,0, 293,6) - Remplissage : LightBlue, Bordure : Black
+2025-05-01T19:05:40.159415400 : Annulation : suppression du nœud N2
+2025-05-01T19:05:40.160417400 : Dernière action annulée.
+2025-05-01T19:05:57.676300700 : Action : Ajouter un nœud
+2025-05-01T19:05:57.680314100 : Mode sélectionné : addNode
+2025-05-01T19:05:58.156585900 : Nœud N2 décoré placé à : (314,4, 310,4) - Remplissage : LightBlue, Bordure : Black
+2025-05-01T19:05:58.971416300 : Action : Ajouter un nœud
+2025-05-01T19:05:58.975411 : Mode sélectionné : addNode
+2025-05-01T19:05:59.395941400 : Nœud N3 décoré placé à : (641,6, 308,0) - Remplissage : LightBlue, Bordure : Black
+2025-05-01T19:06:00.195916400 : Action : Ajouter un arc
+2025-05-01T19:06:00.199521400 : Mode sélectionné : addEdge
+2025-05-01T19:06:01.763086300 : Arc décoré ajouté [E0] de N0 à N2 - Couleur : #808080
+2025-05-01T19:06:02.684995400 : Action : Ajouter un arc
+2025-05-01T19:06:02.697480500 : Mode sélectionné : addEdge
+2025-05-01T19:06:04.092147 : Arc décoré ajouté [E1] de N2 à N1 - Couleur : #808080
+2025-05-01T19:06:05.835084600 : Action : Ajouter un arc
+2025-05-01T19:06:05.849085600 : Mode sélectionné : addEdge
+2025-05-01T19:06:07.339136 : Arc décoré ajouté [E2] de N1 à N3 - Couleur : #808080
+2025-05-01T19:06:09.127846800 : Annulation : arc supprimé de N1 à N3
+2025-05-01T19:06:09.129335200 : Dernière action annulée.
+2025-05-01T19:06:26.786735500 : Chemin trouvé : Pas de chemin trouvé
+2025-05-01T19:06:37.112364400 : Fichier chargé avec succès.
+2025-05-01T19:07:11.897279 : Fichier enregistré avec succès.
+2025-05-01T19:07:13.248809100 : Annulation : arc supprimé de N2 à N1
+2025-05-01T19:07:13.249319100 : Dernière action annulée.
+2025-05-01T19:07:14.231052400 : Annulation : arc supprimé de N0 à N2
+2025-05-01T19:07:14.232295600 : Dernière action annulée.
+2025-05-01T19:07:15.231608300 : Annulation : suppression du nœud N3
+2025-05-01T19:07:15.231608300 : Dernière action annulée.
+2025-05-01T19:07:16.871632500 : Annulation : suppression du nœud N2
+2025-05-01T19:07:16.872953400 : Dernière action annulée.
+2025-05-01T19:07:17.934311 : Annulation : suppression du nœud N1
+2025-05-01T19:07:17.935642400 : Dernière action annulée.
+2025-05-01T19:07:18.928575700 : Annulation : suppression du nœud N0
+2025-05-01T19:07:18.928575700 : Dernière action annulée.
+2025-05-01T19:07:20.131709800 : Action : Ajouter un nœud
+2025-05-01T19:07:20.144942500 : Mode sélectionné : addNode
+2025-05-01T19:07:20.451699800 : Nœud N0 décoré placé à : (91,2, 99,2) - Remplissage : LightBlue, Bordure : Black
+2025-05-01T19:07:21.122324300 : Action : Ajouter un nœud
+2025-05-01T19:07:21.132084600 : Mode sélectionné : addNode
+2025-05-01T19:07:21.467520200 : Nœud N1 décoré placé à : (286,4, 123,2) - Remplissage : LightBlue, Bordure : Black
+2025-05-01T19:07:22.451416900 : Action : Ajouter un nœud
+2025-05-01T19:07:22.465983500 : Mode sélectionné : addNode
+2025-05-01T19:07:22.827515800 : Nœud N2 décoré placé à : (449,6, 143,2) - Remplissage : LightBlue, Bordure : Black
+2025-05-01T19:07:23.906760500 : Action : Ajouter un arc
+2025-05-01T19:07:23.913767100 : Mode sélectionné : addEdge
+2025-05-01T19:07:25.095162600 : Arc décoré ajouté [E5] de N0 à N1 - Couleur : #808080
+2025-05-01T19:07:25.859941300 : Action : Ajouter un arc
+2025-05-01T19:07:25.874814 : Mode sélectionné : addEdge
+2025-05-01T19:07:27.187521500 : Arc décoré ajouté [E6] de N1 à N2 - Couleur : #808080
+2025-05-01T19:07:31.894201300 : Annulation : arc supprimé de N1 à N2
+2025-05-01T19:07:31.895220600 : Dernière action annulée.
+2025-05-01T19:07:37.462084200 : Annulation : arc supprimé de N0 à N1
+2025-05-01T19:07:37.463082 : Dernière action annulée.
+2025-05-01T19:07:41.679060800 : Annulation : suppression du nœud N2
+2025-05-01T19:07:41.680062200 : Dernière action annulée.
+2025-05-01T19:07:45.742761700 : Annulation : suppression du nœud N1
+2025-05-01T19:07:45.743761300 : Dernière action annulée.
+2025-05-01T19:10:15.588493200 : Application initialized.
+2025-05-01T19:10:17.226601300 : Action : Ajouter un nœud
+2025-05-01T19:10:17.240717400 : Mode sélectionné : addNode
+2025-05-01T19:10:17.535391200 : Nœud N0 décoré placé à : (115,2, 141,6) - Remplissage : LightBlue, Bordure : Black
+2025-05-01T19:10:18.146234 : Action : Ajouter un nœud
+2025-05-01T19:10:18.151401200 : Mode sélectionné : addNode
+2025-05-01T19:10:18.669019600 : Nœud N1 décoré placé à : (240,8, 114,4) - Remplissage : LightBlue, Bordure : Black
+2025-05-01T19:10:19.449556700 : Action : Ajouter un nœud
+2025-05-01T19:10:19.453957900 : Mode sélectionné : addNode
+2025-05-01T19:10:19.889621200 : Nœud N2 décoré placé à : (283,2, 219,2) - Remplissage : LightBlue, Bordure : Black
+2025-05-01T19:10:20.778223300 : Action : Ajouter un arc
+2025-05-01T19:10:20.782745500 : Mode sélectionné : addEdge
+2025-05-01T19:10:22.220707500 : Arc décoré ajouté [E0] de N0 à N1 - Couleur : #808080
+2025-05-01T19:10:22.970322400 : Action : Ajouter un arc
+2025-05-01T19:10:22.974742 : Mode sélectionné : addEdge
+2025-05-01T19:10:24.337703900 : Arc décoré ajouté [E1] de N1 à N2 - Couleur : #808080
+2025-05-01T19:10:26.242036600 : Annulation : arc supprimé de N1 à N2
+2025-05-01T19:10:26.243038 : Dernière action annulée.
+2025-05-01T19:11:32.363953200 : Application initialized.
+2025-05-01T19:11:33.882557 : Action : Ajouter un nœud
+2025-05-01T19:11:33.895559900 : Mode sélectionné : addNode
+2025-05-01T19:11:34.204344 : Nœud N0 décoré placé à : (114,4, 92,0) - Remplissage : LightBlue, Bordure : Black
+2025-05-01T19:11:35.059103300 : Action : Ajouter un nœud
+2025-05-01T19:11:35.064088400 : Mode sélectionné : addNode
+2025-05-01T19:11:35.386450300 : Nœud N1 décoré placé à : (303,2, 243,2) - Remplissage : LightBlue, Bordure : Black
+2025-05-01T19:11:36.001522800 : Action : Ajouter un arc
+2025-05-01T19:11:36.003531 : Mode sélectionné : addEdge
+2025-05-01T19:11:37.477079300 : Arc décoré ajouté [E0] de N0 à N1 - Couleur : #808080
+2025-05-01T19:11:38.536473500 : Action : Ajouter un nœud
+2025-05-01T19:11:38.539718700 : Mode sélectionné : addNode
+2025-05-01T19:11:38.898482500 : Nœud N2 décoré placé à : (125,6, 269,6) - Remplissage : LightBlue, Bordure : Black
+2025-05-01T19:11:39.897340300 : Action : Ajouter un arc
+2025-05-01T19:11:39.901330700 : Mode sélectionné : addEdge
+2025-05-01T19:11:41.650255900 : Arc décoré ajouté [E1] de N1 à N2 - Couleur : #808080
+2025-05-01T19:11:43.129403300 : Annulation : arc supprimé de N1 à N2
+2025-05-01T19:11:43.129403300 : Dernière action annulée.
+2025-05-01T19:12:32.726375300 : Application initialized.
+2025-05-01T19:12:36.008206200 : Action : Ajouter un nœud
+2025-05-01T19:12:36.017852200 : Mode sélectionné : addNode
+2025-05-01T19:12:36.268353 : Nœud N0 décoré placé à : (168,8, 198,4) - Remplissage : LightBlue, Bordure : Black
+2025-05-01T19:12:36.880762800 : Action : Ajouter un nœud
+2025-05-01T19:12:36.884777500 : Mode sélectionné : addNode
+2025-05-01T19:12:37.191975300 : Nœud N1 décoré placé à : (253,6, 109,6) - Remplissage : LightBlue, Bordure : Black
+2025-05-01T19:12:38.490265 : Action : Ajouter un arc
+2025-05-01T19:12:38.492264300 : Mode sélectionné : addEdge
+2025-05-01T19:12:40.163945500 : Arc décoré ajouté [E0] de N0 à N1 - Couleur : #808080
+2025-05-01T19:12:40.842266700 : Action : Ajouter un nœud
+2025-05-01T19:12:40.846847100 : Mode sélectionné : addNode
+2025-05-01T19:12:41.266144400 : Nœud N2 décoré placé à : (316,8, 282,4) - Remplissage : LightBlue, Bordure : Black
+2025-05-01T19:12:42.088677 : Action : Ajouter un arc
+2025-05-01T19:12:42.093703200 : Mode sélectionné : addEdge
+2025-05-01T19:12:43.593741800 : Arc décoré ajouté [E1] de N1 à N2 - Couleur : #808080
+2025-05-01T19:12:45.047461800 : Annulation : arc supprimé de N1 à N2
+2025-05-01T19:12:45.047461800 : Dernière action annulée.
+2025-06-07T15:30:47.926500500 : Database connection failed. Initialization aborted.
+2025-06-07T15:30:55.970143400 : Action : Ajouter un nœud
+2025-06-07T15:30:59.481285200 : Action : Ajouter un nœud
+2025-06-07T15:33:10.799777700 : Application initialized.
+2025-06-07T15:33:14.569767400 : Action : Ajouter un nœud
+2025-06-07T15:33:14.592096600 : Mode sélectionné : addNode
+2025-06-07T15:33:15.302783400 : Nœud N0 décoré placé à : (213,6, 23,2) - Remplissage : LightBlue, Bordure : Black
+2025-06-07T15:42:00.133902900 : Journalisation manuelle déclenchée
+2025-06-07T15:44:56.208546500 : Fichier chargé avec succès.
+2025-06-07T15:44:59.180068200 : Fichier chargé avec succès.
+2025-06-07T16:38:08.004489300 : Action : Ajouter un nœud
+2025-06-07T16:38:08.018006900 : Mode sélectionné : addNode
+2025-06-07T16:38:08.862210100 : Nœud N1 décoré placé à : (348,0, 122,4) - Remplissage : LightBlue, Bordure : Black
+2025-06-07T16:38:10.484596200 : Action : Ajouter un nœud
+2025-06-07T16:38:10.490157600 : Mode sélectionné : addNode
+2025-06-07T16:38:12.405594300 : Nœud N2 décoré placé à : (431,2, 68,0) - Remplissage : LightBlue, Bordure : Black
+2025-06-07T16:38:26.181813400 : Action : Ajouter un arc
+2025-06-07T16:38:26.186829800 : Mode sélectionné : addEdge
+2025-06-07T16:38:27.777603100 : Arc décoré ajouté [E7] de N0 à N2 - Couleur : #808080
+2025-06-07T16:38:28.790068600 : Action : Ajouter un arc
+2025-06-07T16:38:28.794073900 : Mode sélectionné : addEdge
+2025-06-07T16:38:30.198044500 : Arc décoré ajouté [E8] de N0 à N1 - Couleur : #808080
+2025-06-07T16:38:31.196764200 : Action : Ajouter un arc
+2025-06-07T16:38:31.200762700 : Mode sélectionné : addEdge
+2025-06-07T16:38:32.741437900 : Arc décoré ajouté [E9] de N2 à N1 - Couleur : #808080
+2025-06-07T16:38:33.933719900 : Action : Ajouter un nœud
+2025-06-07T16:38:33.937737800 : Mode sélectionné : addNode
+2025-06-07T16:38:34.773593100 : Nœud N3 décoré placé à : (232,8, 138,4) - Remplissage : LightBlue, Bordure : Black
+2025-06-07T16:38:35.772499 : Action : Ajouter un arc
+2025-06-07T16:38:35.776630800 : Mode sélectionné : addEdge
+2025-06-07T16:38:37.205441400 : Arc décoré ajouté [E10] de N0 à N3 - Couleur : #808080
+2025-06-07T16:38:38.628807100 : Action : Ajouter un arc
+2025-06-07T16:38:38.632808600 : Mode sélectionné : addEdge
+2025-06-07T16:38:40.126153100 : Arc décoré ajouté [E11] de N3 à N1 - Couleur : #808080
+2025-06-07T16:39:12.624183700 : Chemin trouvé : N0 -> N1
+2025-06-07T16:39:25.245965400 : Action : Ajouter un arc
+2025-06-07T16:39:25.250006400 : Mode sélectionné : addEdge
+2025-06-07T16:39:28.789345600 : Action : Ajouter un nœud
+2025-06-07T16:39:28.793350500 : Mode sélectionné : addNode
+2025-06-07T16:39:29.597224500 : Nœud N4 décoré placé à : (305,6, 190,4) - Remplissage : LightBlue, Bordure : Black
+2025-06-07T16:41:41.788633600 : Action : Ajouter un arc
+2025-06-07T16:41:41.793640100 : Mode sélectionné : addEdge
+2025-06-07T16:41:43.341088900 : Arc décoré ajouté [E12] de N3 à N4 - Couleur : #808080
+2025-06-07T16:41:44.204650800 : Action : Ajouter un arc
+2025-06-07T16:41:44.207670900 : Mode sélectionné : addEdge
+2025-06-07T16:41:45.941748300 : Arc décoré ajouté [E13] de N1 à N4 - Couleur : #808080
+2025-06-07T16:41:46.916951 : Action : Ajouter un arc
+2025-06-07T16:41:46.921662 : Mode sélectionné : addEdge
+2025-06-07T16:41:53.540940900 : Arc décoré ajouté [E14] de N2 à N4 - Couleur : #808080
+2025-06-07T16:42:06.651757600 : Chemin trouvé : N0 -> N2 -> N4
+2025-06-07T16:50:00.289013 : Fichier enregistré avec succès.
+2025-06-07T16:51:28.202923700 : Action : Ajouter un arc
+2025-06-07T16:51:28.207923100 : Mode sélectionné : addEdge
+2025-06-07T16:51:29.905921200 : Action : Ajouter un nœud
+2025-06-07T16:51:29.909514800 : Mode sélectionné : addNode
+2025-06-07T16:51:30.875321600 : Nœud N5 décoré placé à : (392,8, 157,6) - Remplissage : LightBlue, Bordure : Black
+2025-06-07T16:51:32.098635300 : Action : Ajouter un arc
+2025-06-07T16:51:32.102636 : Mode sélectionné : addEdge
+2025-06-07T16:51:33.779366 : Arc décoré ajouté [E15] de N4 à N5 - Couleur : #808080
+2025-06-07T16:51:34.802973500 : Action : Ajouter un arc
+2025-06-07T16:51:34.805964 : Mode sélectionné : addEdge
+2025-06-07T16:51:36.587111200 : Arc décoré ajouté [E16] de N1 à N5 - Couleur : #808080
+2025-06-07T16:51:37.522113600 : Action : Ajouter un arc
+2025-06-07T16:51:37.526773800 : Mode sélectionné : addEdge
+2025-06-07T16:51:39.371624200 : Arc décoré ajouté [E17] de N2 à N5 - Couleur : #808080
+2025-06-07T16:52:08.123521400 : Chemin trouvé : N0 -> N2 -> N5
+2025-06-07T16:52:13.514009300 : Action : Ajouter un nœud
+2025-06-07T16:52:13.518088500 : Mode sélectionné : addNode
+2025-06-07T16:52:14.722364 : Nœud N6 décoré placé à : (410,4, 239,2) - Remplissage : LightBlue, Bordure : Black
+2025-06-07T16:52:15.667574800 : Action : Ajouter un arc
+2025-06-07T16:52:15.671619700 : Mode sélectionné : addEdge
+2025-06-07T16:52:17.306989100 : Arc décoré ajouté [E18] de N4 à N6 - Couleur : #808080
+2025-06-07T16:52:24.674772400 : Action : Ajouter un arc
+2025-06-07T16:52:24.679800300 : Mode sélectionné : addEdge
+2025-06-07T16:52:26.339739 : Arc décoré ajouté [E19] de N2 à N6 - Couleur : #808080
+2025-06-07T16:52:29.490557300 : Action : Ajouter un arc
+2025-06-07T16:52:29.495580800 : Mode sélectionné : addEdge
+2025-06-07T16:52:30.970206600 : Arc décoré ajouté [E20] de N5 à N6 - Couleur : #808080
+2025-06-07T16:52:56.282637600 : Chemin trouvé : N0 -> N2 -> N6
+2025-06-07T16:53:02.386718800 : Action : Ajouter un nœud
+2025-06-07T16:53:02.391763900 : Mode sélectionné : addNode
+2025-06-07T16:53:03.402566400 : Nœud N7 décoré placé à : (509,6, 182,4) - Remplissage : LightBlue, Bordure : Black
+2025-06-07T16:53:04.490146 : Action : Ajouter un arc
+2025-06-07T16:53:04.494992900 : Mode sélectionné : addEdge
+2025-06-07T16:53:06.194514900 : Arc décoré ajouté [E21] de N5 à N7 - Couleur : #808080
+2025-06-07T16:53:12.634043500 : Action : Ajouter un arc
+2025-06-07T16:53:12.638654600 : Mode sélectionné : addEdge
+2025-06-07T16:53:14.002912200 : Arc décoré ajouté [E22] de N6 à N7 - Couleur : #808080
+2025-06-07T16:53:30.409665200 : Chemin trouvé : N0 -> N2 -> N5 -> N7
+2025-06-07T16:53:42.225793400 : Action : Ajouter un arc
+2025-06-07T16:53:42.230786900 : Mode sélectionné : addEdge
+2025-06-07T16:53:44.170644700 : Arc décoré ajouté [E23] de N2 à N7 - Couleur : #808080
+2025-06-07T16:53:48.977676300 : Chemin trouvé : N0 -> N2 -> N7
+2025-06-07T17:07:36.791439400 : Action : Ajouter un nœud
+2025-06-07T17:07:36.796443100 : Mode sélectionné : addNode
+2025-06-07T17:07:40.738261400 : Nœud N8 décoré placé à : (427,2, 25,6) - Remplissage : LightBlue, Bordure : #800000
+2025-06-07T17:07:45.350793500 : Action : Ajouter un nœud
+2025-06-07T17:07:45.355568500 : Mode sélectionné : addNode
+2025-06-07T17:07:46.256460100 : Nœud N9 décoré placé à : (355,2, 19,2) - Remplissage : #FFFF80, Bordure : #800000
+2025-06-07T17:07:52.939451400 : Fichier chargé avec succès.
+2025-06-07T17:07:54.723659400 : Journalisation manuelle déclenchée
+2025-06-07T17:07:58.772555100 : Annulation : suppression du nœud N9
+2025-06-07T17:07:58.772555100 : Dernière action annulée.
+2025-06-07T17:18:34.977665 : Fichier enregistré avec succès.
+2025-06-09T07:57:14.019336500 : Application initialized.
+2025-06-09T09:35:20.555443200 : Database connection failed. Initialization aborted.
+2025-06-09T09:36:04.435753600 : Fichier chargé avec succès.
+2025-06-09T09:36:13.876309400 : Fichier chargé avec succès.
+2025-06-09T09:38:17.035626200 : Action : Ajouter un nœud
+2025-06-09T09:38:20.572573300 : Action : Ajouter un nœud
+2025-06-09T09:38:43.118086700 : Action : Ajouter un nœud
+2025-06-09T09:40:08.099876900 : Application initialized.
+2025-06-09T09:40:10.656890800 : Action : Ajouter un nœud
+2025-06-09T09:40:10.681157600 : Mode sélectionné : addNode
+2025-06-09T09:40:17.936742700 : Nœud N0 décoré placé à : (145,6, 72,0) - Remplissage : LightBlue, Bordure : Black
+2025-06-09T09:41:33.259401400 : Application initialized.
+2025-06-09T09:47:32.920634400 : Application initialized.
+2025-06-09T09:47:34.647074800 : Application initialized.
+2025-06-09T09:47:47.861496200 : Application initialized.
+2025-06-09T09:48:03.303652700 : Action : Ajouter un nœud
+2025-06-09T09:48:03.327170100 : Mode sélectionné : addNode
+2025-06-09T09:52:53.203859200 : Application initialized.
+2025-06-09T11:05:02.250388300 : Application initialized.
+2025-06-09T11:05:08.866135100 : Action : Ajouter un nœud
+2025-06-09T11:05:08.885351200 : Mode sélectionné : addNode
+2025-06-09T11:05:09.760283100 : Nœud N0 décoré placé à : (264,8, 4,8) - Remplissage : LightBlue, Bordure : Black
+2025-06-09T11:05:12.427242600 : Annulation : suppression du nœud N0
+2025-06-09T11:05:12.427242600 : Dernière action annulée.
+2025-06-09T11:05:13.178623500 : Action : Ajouter un nœud
+2025-06-09T11:05:13.183225800 : Mode sélectionné : addNode
+2025-06-09T11:05:13.938589400 : Nœud N0 décoré placé à : (232,0, 117,6) - Remplissage : LightBlue, Bordure : Black
+2025-06-09T11:05:20.475430600 : Action : Ajouter un nœud
+2025-06-09T11:05:20.480440500 : Mode sélectionné : addNode
+2025-06-09T11:05:21.331414100 : Nœud N1 décoré placé à : (439,2, 196,0) - Remplissage : LightBlue, Bordure : Black
+2025-06-09T11:05:23.820108600 : Action : Ajouter un arc
+2025-06-09T11:05:23.824054100 : Mode sélectionné : addEdge
+2025-06-09T11:05:25.688551 : Arc décoré ajouté [E0] de N0 à N1 - Couleur : #808080
+2025-06-09T11:05:27.911473200 : Annulation : arc supprimé de N0 à N1
+2025-06-09T11:05:27.911991200 : Dernière action annulée.
+2025-06-09T11:05:29.531518100 : Action : Ajouter un nœud
+2025-06-09T11:05:29.535538800 : Mode sélectionné : addNode
+2025-06-09T11:05:30.859363800 : Nœud N2 décoré placé à : (379,2, 327,2) - Remplissage : LightBlue, Bordure : Black
+2025-06-09T11:05:31.964010400 : Action : Ajouter un nœud
+2025-06-09T11:05:31.968515100 : Mode sélectionné : addNode
+2025-06-09T11:05:32.932016600 : Nœud N3 décoré placé à : (543,2, 313,6) - Remplissage : LightBlue, Bordure : Black
+2025-06-09T11:05:35.523520700 : Action : Ajouter un arc
+2025-06-09T11:05:35.528056800 : Mode sélectionné : addEdge
+2025-06-09T11:05:43.715973400 : Action : Ajouter un nœud
+2025-06-09T11:05:43.720496200 : Mode sélectionné : addNode
+2025-06-09T11:05:44.452543 : Nœud N4 décoré placé à : (282,4, 256,8) - Remplissage : Red, Bordure : Black
+2025-06-09T11:05:59.012671800 : Action : Ajouter un nœud
+2025-06-09T11:05:59.017611500 : Mode sélectionné : addNode
+2025-06-09T11:05:59.870082300 : Nœud N5 décoré placé à : (376,0, 271,2) - Remplissage : #8099FF, Bordure : #FFFF4D
+2025-06-09T11:06:02.164371900 : Action : Ajouter un arc
+2025-06-09T11:06:02.167810500 : Mode sélectionné : addEdge
+2025-06-09T11:06:03.628911700 : Arc décoré ajouté [E0] de N0 à N1 - Couleur : #808080
+2025-06-09T11:06:04.652577600 : Action : Ajouter un arc
+2025-06-09T11:06:04.657546900 : Mode sélectionné : addEdge
+2025-06-09T11:06:06.653358100 : Arc décoré ajouté [E1] de N1 à N5 - Couleur : #808080
+2025-06-09T11:06:07.628833700 : Action : Ajouter un arc
+2025-06-09T11:06:07.632869300 : Mode sélectionné : addEdge
+2025-06-09T11:06:09.813454600 : Arc décoré ajouté [E2] de N5 à N2 - Couleur : #808080
+2025-06-09T11:06:16.045151200 : Action : Ajouter un arc
+2025-06-09T11:06:16.049228900 : Mode sélectionné : addEdge
+2025-06-09T11:06:17.885562200 : Arc décoré ajouté [E3] de N5 à N4 - Couleur : #808080
+2025-06-09T11:06:19.061144600 : Action : Ajouter un arc
+2025-06-09T11:06:19.065161200 : Mode sélectionné : addEdge
+2025-06-09T11:06:20.813635 : Arc décoré ajouté [E4] de N5 à N3 - Couleur : #808080
+2025-06-09T11:06:22.109981500 : Action : Ajouter un arc
+2025-06-09T11:06:22.113981100 : Mode sélectionné : addEdge
+2025-06-09T11:06:24.023144800 : Arc décoré ajouté [E5] de N1 à N3 - Couleur : #808080
+2025-06-09T11:06:37.774520700 : Action : Ajouter un arc
+2025-06-09T11:06:37.778368600 : Mode sélectionné : addEdge
+2025-06-09T11:06:39.512046400 : Arc décoré ajouté [E6] de N0 à N4 - Couleur : #4D3399
+2025-06-09T11:07:11.097063600 : Chemin trouvé : N0 -> N1 -> N3

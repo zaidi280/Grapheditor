@@ -1,0 +1,16 @@
+package logger;
+
+import java.io.FileWriter;
+import java.io.IOException;
+import java.time.LocalDateTime;
+
+public class FileLogger implements ILogStrategy {
+	@Override
+    public void log(String message) {
+        try (FileWriter writer = new FileWriter("logger.txt", true)) {
+            writer.write(LocalDateTime.now() + " : " + message + "\n");
+        } catch (IOException e) {
+            e.printStackTrace();
+        }
+    }
+}
